@@ -1,0 +1,44 @@
+name: Update EPG
+
+on:
+  schedule:
+    - cron: "10 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate EPG
+        run: python scripts/update_epg.py
+
+      - name: Commit updated public files
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update generated EPG"
+          file_pattern: "public/epg.xml public/skylink_epg_matches.csv public/status.txt data/skylink_source.xml"
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v4
