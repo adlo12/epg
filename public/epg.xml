@@ -198,6 +198,9 @@
   <channel id="15503-radio-maria">
     <display-name>Rádio Mária Slovensko</display-name>
   </channel>
+  <channel id="prima-cool-sk">
+    <display-name>Prima Cool SK</display-name>
+  </channel>
   <channel id="33-joj">
     <display-name>JOJ</display-name>
   </channel>
@@ -74495,6 +74498,1319 @@ Hlavní postavou příběhu je emancipovaná Erin Grant, bývalá sekretářka F
   <programme start="20260705073000 +0200" stop="20260705080000 +0200" channel="15441-joj-24">
     <title>Rozhovory 24</title>
     <desc> (2026)</desc>
+  </programme>
+  <programme start="20260628035500 +0200" stop="20260628045500 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (5)</title>
+    <sub-title>Legyek ura S09 E05.</sub-title>
+    <desc>Két FBI-ügynök, Fox Mulder (David Duchovny), aki gyerekként találkozott az idegenekkel, és a tudományban hívő Dana Scully (Gillian Anderson) együttes erővel vizsgálják a furcsa és megmagyarázhatatlan ügyeket, és próbálják a maguk módján értelmezni a hihetetlent, miközben rejtett erők akadályozzák az erőfeszítéseiket. Director: Kim Manners. Actors: Gillian Anderson (Dana Scully), Robert Patrick (John Doggett), Annabeth Gish (Monica Reyes), Samaire Armstrong (Natalie Gordon), Erick Avari (Dr. Herb Fountain) (2001)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260628045500 +0200" stop="20260628060000 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (6)</title>
+    <sub-title>Nem bízhatsz senkiben S09 E06.</sub-title>
+    <desc>Két FBI-ügynök, Fox Mulder (David Duchovny), aki gyerekként találkozott az idegenekkel, és a tudományban hívő Dana Scully (Gillian Anderson) együttes erővel vizsgálják a furcsa és megmagyarázhatatlan ügyeket, és próbálják a maguk módján értelmezni a hihetetlent, miközben rejtett erők akadályozzák az erőfeszítéseiket. Director: Kim Manners. Actors: Gillian Anderson (Dana Scully), Mitch Pileggi (Walter Skinner), Robert Patrick (John Doggett), Annabeth Gish (Monica Reyes), David Duchovny (Fox Mulder) (2002)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260628060000 +0200" stop="20260628070000 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (7)</title>
+    <sub-title>Az ismeretlen férfi S09 E07.</sub-title>
+    <desc>Két FBI-ügynök, Fox Mulder (David Duchovny), aki gyerekként találkozott az idegenekkel, és a tudományban hívő Dana Scully (Gillian Anderson) együttes erővel vizsgálják a furcsa és megmagyarázhatatlan ügyeket, és próbálják a maguk módján értelmezni a hihetetlent, miközben rejtett erők akadályozzák az erőfeszítéseiket. Director: Michelle Maclaren. Actors: Gillian Anderson (Dana Scully), Robert Patrick (John Doggett), Annabeth Gish (Monica Reyes), Mitch Pileggi (Walter Skinner), Eduardo Antonio Garcia (Mariano Molina) (2002)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260628070000 +0200" stop="20260628080000 +0200" channel="prima-cool-sk">
+    <title>CSI: A helyszínelők XIV (2)</title>
+    <sub-title>Fogd a pénzt és fuss! S14 E02. Las Vegas a szerencse, a milliomosok és a fényűzés városa. Gil Grissom és csapata azonban jól ismeri a sötét oldalát.</sub-title>
+    <desc>ok csak akkor vehetik fel velük a versenyt, ha naprakészek. A 14. évad A csapatot nagyon megviseli kollégájuk, Morgan és Brass nyomozó lányának az elrablása. A helyszínelők vezetője, Russell (Ted Danson), valamint Julie (Elizabeth Shue) és a csapat mindent elkövet, hogy Ecklie és Brass között helyreálljon a béke, amit az a sorozatgyilkos dúlt fel, aki Dante Poklának helyszíneit elevenítette meg a gyilkosságaiban. Ám Brass nem tudja egyedül feldolgozni saját felelősségét és lánya tettét. Director: Louis Shaw Milito. Actors: Ted Danson (CSI D.B. Russell), Elisabeth Shue (CSI Julie Finlay), George Eads (CSI Nick Stokes), Jorja Fox (CSI Sara Sidle), Eric Szmanda (CSI Greg Sanders) (2013)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260628080000 +0200" stop="20260628085500 +0200" channel="prima-cool-sk">
+    <title>CSI: A helyszínelők XIV (3)</title>
+    <sub-title>Fáklya dal S14 E03. Hatalmas pánik tör ki egy koncerten és a tömeg megvadulva hagyja el a rendezvényt. A feldúlt helyszínen négy holttest marad.</sub-title>
+    <desc>ok csak akkor vehetik fel velük a versenyt, ha naprakészek. A 14. évad A csapatot nagyon megviseli kollégájuk, Morgan és Brass nyomozó lányának az elrablása. A helyszínelők vezetője, Russell (Ted Danson), valamint Julie (Elizabeth Shue) és a csapat mindent elkövet, hogy Ecklie és Brass között helyreálljon a béke, amit az a sorozatgyilkos dúlt fel, aki Dante Poklának helyszíneit elevenítette meg a gyilkosságaiban. Ám Brass nem tudja egyedül feldolgozni saját felelősségét és lánya tettét. Director: Brad Tanenbaum. Actors: Ted Danson (CSI D.B. Russell), Elisabeth Shue (CSI Julie Finlay), George Eads (CSI Nick Stokes), Jorja Fox (CSI Sara Sidle), Jon Wellner (Lab Tech Henry Andrews) (2013)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260628085500 +0200" stop="20260628094500 +0200" channel="prima-cool-sk">
+    <title>CSI: A helyszínelők XIV (4)</title>
+    <sub-title>Az utolsó vacsora S14 E04. Botrányos esemény történik a népszerű főzős valóságshow egyik élő adásában.</sub-title>
+    <desc>ok csak akkor vehetik fel velük a versenyt, ha naprakészek. A 14. évad A csapatot nagyon megviseli kollégájuk, Morgan és Brass nyomozó lányának az elrablása. A helyszínelők vezetője, Russell (Ted Danson), valamint Julie (Elizabeth Shue) és a csapat mindent elkövet, hogy Ecklie és Brass között helyreálljon a béke, amit az a sorozatgyilkos dúlt fel, aki Dante Poklának helyszíneit elevenítette meg a gyilkosságaiban. Ám Brass nem tudja egyedül feldolgozni saját felelősségét és lánya tettét. Director: Frank Waldeck. Actors: Ted Danson (CSI D.B. Russell), Elisabeth Shue (CSI Julie Finlay), George Eads (CSI Nick Stokes), Jorja Fox (CSI Sara Sidle), Eric Szmanda (CSI Greg Sanders) (2013)</desc>
+    <rating system="AGE">
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20260628094500 +0200" stop="20260628105000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (11)</title>
+    <sub-title>Nem több mint testőr S02 E11. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Az egykori haditengerész, Thomas Sullivan Magnum (Tom Selleck) elfogadja barátja, Robin Masters, a világhírű író meghívását a hawaii otthonába. A luxus birtokon folyamatos a súrlódás Higginsszel, a gondnokkal, ezért Magnum magánnyomozónak áll, és barátai, TC és Rick segítségével a legextrémebb ügyeket is megoldják. Director: Sidney Hayers. Actors: Tom Selleck (Thomas Magnum), John Hillerman (Jonathan Quayle Higgins), Larry Manetti (Orville 'Rick' Wright), Jeff MacKay (Lieutenant McReynolds), Roger E. Mosley (Theodore 'TC' Calvin) (1981)</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260628105000 +0200" stop="20260628115000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (12)</title>
+    <sub-title>Életrajzíró életveszélyben S02 E12. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Az egykori haditengerész, Thomas Sullivan Magnum (Tom Selleck) elfogadja barátja, Robin Masters, a világhírű író meghívását a hawaii otthonába. A luxus birtokon folyamatos a súrlódás Higginsszel, a gondnokkal, ezért Magnum magánnyomozónak áll, és barátai, TC és Rick segítségével a legextrémebb ügyeket is megoldják. Director: Ray Austin. Actors: Tom Selleck (Thomas Magnum), John Hillerman (Jonathan Quayle Higgins), Larry Manetti (Orville 'Rick' Wright), Roger E. Mosley (Theodore 'TC' Calvin), Patch MacKenzie (Virginia Fowler) (1981)</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260628115000 +0200" stop="20260628124000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (5)</title>
+    <sub-title>Mű és ítészek S04 E05. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Mary Alice váratlan halála végigsöpör Akácos köz idillikusnak tűnő, ám sötét titkokat rejtő, gazdagokkal tarkított lakóparkján. A barátnők, Susan, Lynette, Bree és Gabrielle értetlenül állnak a tragédia előtt, és elhatározzák, hogy kiderítik, mi vezette Mary-t erre a végzetes tettre. Director: David Grossman. Actors: Teri Hatcher (Susan Delfino), Felicity Huffman (Lynette Scavo), Marcia Cross (Bree Hodge), Eva Longoria (Gabrielle Lang), Nicollette Sheridan (Edie Britt) (2007)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260628124000 +0200" stop="20260628134000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (6)</title>
+    <sub-title>Félelmek S04 E06. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Ahogy közeledik Halloween, Edie legnagyobb félelme valóra válik Carlosszal kapcsolatban. Susan felfedezi, hogy Mike apja, akiről azt hitte, hogy halott, valójában él és életfogytiglani börtönbüntetését tölti. Danielle vajúdni kezd Bob és Lee halloweeni partiján, ezért Bree beveti magát. Director: Larry Shaw. Actors: Teri Hatcher (Susan Delfino), Felicity Huffman (Lynette Scavo), Marcia Cross (Bree Hodge), Eva Longoria (Gabrielle Lang), Nicollette Sheridan (Edie Britt) (2007)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260628134000 +0200" stop="20260628143500 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (7)</title>
+    <sub-title>Ne ítélj külsőre! S04 E07. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>ajönnek, hogy nagyon más nézeteket vallanak, mint Susan és Mike. Director: David Warren. Actors: Marcia Cross (Bree Hodge), Teri Hatcher (Susan Delfino), Felicity Huffman (Lynette Scavo), Eva Longoria (Gabrielle Lang), James Denton (Mike Delfino) (2007)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260628143500 +0200" stop="20260628153500 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (8)</title>
+    <sub-title>Távoli múlt S04 E08. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Adam Mayfair múltjából felbukkan Sylvia, a titokzatos zaklató. A rendőrség kihallgatja Gabrielle-t az eltűnt férje, Victor hollétéről, miközben Carlos nem tudja eldönteni, hogy bejelentsék-e a Victor elleni merényletet. Bree és Orson házasságát alaposan próbára teszi a folytonos gyereksírás. Director: Jay Torres. Actors: Teri Hatcher (Susan Delfino), Felicity Huffman (Lynette Scavo), Marcia Cross (Bree Hodge), Eva Longoria (Gabrielle Lang), Nicollette Sheridan (Edie Britt) (2007)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260628153500 +0200" stop="20260628163500 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (9)</title>
+    <sub-title>Valami közeleg S04 E09. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Mary Alice váratlan halála végigsöpör Akácos köz idillikusnak tűnő, ám sötét titkokat rejtő, gazdagokkal tarkított lakóparkján. A barátnők, Susan, Lynette, Bree és Gabrielle értetlenül állnak a tragédia előtt, és elhatározzák, hogy kiderítik, mi vezette Mary-t erre a végzetes tettre. Director: David Grossman. Actors: Felicity Huffman (Lynette Scavo), Teri Hatcher (Susan Delfino), Eva Longoria (Gabrielle Lang), Marcia Cross (Bree Hodge), Kathryn Joosten (Karen McCluskey) (2007)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260628163500 +0200" stop="20260628173500 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk II (4)</title>
+    <sub-title>A gulyásfőző verseny S02 E04. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>A faluban mindenki a gulyásfőző versenyre készül, ahol a résztvevők - az elmúlt évek tapasztalatai alapján - idén is mellőzni fogják a fairplay szabályait. Közben a részegen vezető Szifontól Stoki elveszi a traktorkulcsát, amit csak akkor ad vissza neki, ha egyszer józanul megfújja a szondát. Szifon a Doktor segítségét kéri a detoxikáláshoz, ám a józanság pillanatai jobban megviselik, mint a részegség, de erre a Doktornak van egy sajátos gyógymódja. Laci mindeközben azzal próbál bevágódni Tecánál, hogy vállalja a söröshordók kiszállítását, ám ebbe kis híján belerokkan. Director: Kapitány Iván. Actors: Csuja Imre (Polgármester), Lovas Rozi (Erika), Lengyel Tamás (Gyuri), Bánki Gergely (Laci), Schmied Zoltán (Pap) (2018)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260628173500 +0200" stop="20260628203500 +0200" channel="prima-cool-sk">
+    <title>Legendás állatok: Dumbledore titkai</title>
+    <sub-title>Albus Dumbledore professzor (Jude Law) pontosan tudja, hogy a hatalmas sötét varázsló, Gellert Grindelwald (Mads Mikkelsen) rövidesen átveszi az irányítást a varázslóvilág felett.</sub-title>
+    <desc>Albus Dumbledore professzor (Jude Law) pontosan tudja, hogy a hatalmas sötét varázsló, Gellert Grindelwald (Mads Mikkelsen) rövidesen átveszi az irányítást a varázslóvilág felett. Mivel nem tudja egyedül megállítani, felkéri Newt Scamander magizoológust (Eddie Redmayne), hogy vezesse a rettenthetetlen varázslókból, boszorkányokból és egy bátor mugli pékből álló csapatot a mágus ellen. A veszélyes küldetésben számtalan vadállattal találkoznak, és összecsapnak Grindelwald követőinek egyre növekvő légiójával. A sötét mágus azonban rájön, hogy Dumbledore igazi terve sokkal rafináltabb. Director: David Yates. Actors: Eddie Redmayne (Newt Scamander), Jude Law (Albus Dumbledore), Mads Mikkelsen (Gellert Grindelwald), Ezra Miller (Credence Barebone), Dan Fogler (Jacob Kowalski) (2022)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+    <category lang="en">Children's / Youth programs : Entertainment programs for 10 to </category>
+  </programme>
+  <programme start="20260628203500 +0200" stop="20260628230000 +0200" channel="prima-cool-sk">
+    <title>Mamma Mia! Sose hagyjuk ABBA</title>
+    <sub-title>Tíz évvel azután, hogy a Mamma Mia!</sub-title>
+    <desc>Tíz évvel azután, hogy a Mamma Mia! több mint 600 millió dollár bevételt hozott világszerte, visszatérünk a varázslatos görög szigetre, Kalokairire ebben az új musicalben, mely szintén az ABBA dalaira épül. A film ide-oda ingázik az időben, és megmutatja, hogy a múltbéli kapcsolatok miképp hatnak a jelenre. Így az eredeti szereplőkhöz csatlakoznak fiatal énjeik, köztük a fiatal Donnát alakító Lily James (A legsötétebb óra, Nyomd, Bébi, nyomd!, Downton Abbey). Director: Ol Parker. Actors: Amanda Seyfried (Sophie), Lily James (A fiatal Donna), Pierce Brosnan (Sam), Jeremy Irvine (A fiatal Sam), Christine Baranski (Tanya) (2018)</desc>
+    <rating system="AGE">
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20260628230000 +0200" stop="20260629011500 +0200" channel="prima-cool-sk">
+    <title>Beugró a Paradicsomba</title>
+    <desc>Az elvált házastársak, Georgia (Julia Roberts) és David (George Clooney) összefognak, és Balira utaznak, hogy megakadályozzák lányuk esküvőjét, aki épp ugyanazt a hibát készül elkövetni, amit 25 évvel ezelőtt ők is elkövettek. Bár ki nem állhatják egymást, abban egyetértenek, hogy rossz ötlet a lányuk, Lily részéről feleségül menni Gedéhez, a sármos helyi szigetlakóhoz, akivel a nyaralása alatt ismerkedett össze. A helyszínen azonnal akcióba lépnek, ám a közös ármánykodás nem a várt eredményt hozza. Director: Ol Parker. Actors: George Clooney (David Cotton), Julia Roberts (Georgia Cotton), Kaitlyn Dever (Lily Cotton), Maxime Bouttier (Gede), Billie Lourd (Wren Butler) (2022)</desc>
+    <rating system="AGE">
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20260629011500 +0200" stop="20260629031500 +0200" channel="prima-cool-sk">
+    <title>Hippi túra</title>
+    <sub-title>George (Paul Rudd) és Linda (Jennifer Aniston), a stressztől kikészült manhattani páros Atlanta felé veszi az irányt. Útközben belebotlanak egy hippi tanyába, az Elysiumba.</sub-title>
+    <desc>A menő manhattani házaspár, George (Paul Rudd) és Linda Gergenblatt (Jennifer Aniston) hirtelen munka nélkül maradnak, és újra kell gondolniuk az életüket. Miután kénytelenek a lakásuktól is megválni, Atlantába indulnak. A boldog jövő azonban félúton várja őket. Egy pucéran elsuhanó férfinak köszönhetően az Elysiumban kötnek ki, ahol a hippi és vegán közösség szabadon élvezi a szerelmet. A házaspár úgy dönt, hogy kéthetes próbaidőre maradnak. Ám míg Linda kimondottan élvezi új barátai társaságát, addig George-nak alaposan meggyűlik a baja az Elysium szabályaival. Director: David Wain. Actors: Jennifer Aniston (Linda Gergenblatt), Paul Rudd (George Gergenblatt), Justin Theroux (Seth), Alan Alda (Carvin Waggie), Malin Åkerman (Eva) (2012)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260629031500 +0200" stop="20260629042000 +0200" channel="prima-cool-sk">
+    <title>Nyomtalanul Philadelphiában I (10)</title>
+    <sub-title>S01 E10. Keith eltűnésének a körülményei kezdenek összeállni, amikor is Jason és Nikki megtalálja az erdei faházat, ahol vélhetően fogva tartották a fiút.</sub-title>
+    <desc>A Philadelphiai Rendőrkapitányság eltűnt személyek osztályán minden ügy élet-halál kérdés. A nyomozók számára az eltűnt személyek utáni kutatás örök versenyfutás az idővel, miközben Jason Grant (Scott Caan) és exfelesége, Nikki Batista (Dania Ramirez), az eseteket felhasználva mindent elkövetnek, hogy kiderítsék az igazságot rég eltűnt fiukról. Director: Adam Kane. Actors: Scott Caan (Jason Grant), Dania Ramirez (Nikki Batista), Ryan Broussard (Mike Sherman), Adeola Role (Kemi Adebayo), Graham Verchere (Lucas Hadley) (2023)</desc>
+    <rating system="AGE">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20260629042000 +0200" stop="20260629052500 +0200" channel="prima-cool-sk">
+    <title>Kegyetlen nyár II (1)</title>
+    <sub-title>Isten hozott Chathamben S02 E01. 1999 nyarán Megan, a kisvárosi számítógép-zseni egyáltalán nem örül a társaságkedvelő és titokzatos külföldi cserediák, Isabella érkezésének.</sub-title>
+    <desc>A Csendes-óceán északnyugati részén, egy idilli kisvárosban három tinédzser barátsága veszélybe kerül. Megan, Isabella és Megan legjobb barátja, Luke nemcsak a háború fenyegetésével kénytelenek szembenézni. A közöttük kibontakozó szerelmi háromszög révén idővel feltámad a féltékenység, ráadásul egy megoldatlan rejtély mindannyiuk életére visszafordíthatatlan hatással lesz. Director: Bill Purple. Actors: Sadie Stanley (Megan Landry), Lexi Underwood (Isabella LaRue), Griffin Gluck (Luke Chambers), Lisa Yamada (Parker), Sean Blakemore (Sheriff Jack Myer) (2023)</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260629052500 +0200" stop="20260629062500 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (8)</title>
+    <sub-title>Örök pokoljárás S09 E08.</sub-title>
+    <desc>Két FBI-ügynök, Fox Mulder (David Duchovny), aki gyerekként találkozott az idegenekkel, és a tudományban hívő Dana Scully (Gillian Anderson) együttes erővel vizsgálják a furcsa és megmagyarázhatatlan ügyeket, és próbálják a maguk módján értelmezni a hihetetlent, miközben rejtett erők akadályozzák az erőfeszítéseiket. Director: Kim Manners. Actors: Gillian Anderson (Dana Scully), Robert Patrick (John Doggett), Annabeth Gish (Monica Reyes), Mitch Pileggi (Walter Skinner), Robert E. Beckwith (FBI Cadet) (2002)</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260629062500 +0200" stop="20260629063500 +0200" channel="prima-cool-sk">
+    <title>Nevess csak! XVIII (27)</title>
+    <sub-title>S18 E27. Poén poén hátán a mit sem sejtő, hétköznapi emberek közt rejtett kamerával forgatott sorozatban. Vigyázat, kandikamera indul! - Te pedig Nevess csak!</sub-title>
+    <desc>Poén poén hátán a mit sem sejtő, hétköznapi emberek közt rejtett kamerával forgatott sorozatban. Vigyázat, kandikamera indul! - Te pedig Nevess csak!</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260629063500 +0200" stop="20260629064000 +0200" channel="prima-cool-sk">
+    <title>Nevess csak! XVIII (22)</title>
+    <sub-title>S18 E22. Poén poén hátán a mit sem sejtő, hétköznapi emberek közt rejtett kamerával forgatott sorozatban. Vigyázat, kandikamera indul! - Te pedig Nevess csak!</sub-title>
+    <desc>Poén poén hátán a mit sem sejtő, hétköznapi emberek közt rejtett kamerával forgatott sorozatban. Vigyázat, kandikamera indul! - Te pedig Nevess csak!</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260629064000 +0200" stop="20260629070000 +0200" channel="prima-cool-sk">
+    <title>Nevess csak! XVIII (18)</title>
+    <sub-title>S18 E18. Poén poén hátán a mit sem sejtő, hétköznapi emberek közt rejtett kamerával forgatott sorozatban. Vigyázat, kandikamera indul! - Te pedig Nevess csak!</sub-title>
+    <desc>Poén poén hátán a mit sem sejtő, hétköznapi emberek közt rejtett kamerával forgatott sorozatban. Vigyázat, kandikamera indul! - Te pedig Nevess csak! (2017)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260629070000 +0200" stop="20260629080000 +0200" channel="prima-cool-sk">
+    <title>CSI: New York-i helyszínelők VII (4)</title>
+    <sub-title>Rossz vér S07 E04. Az egykori chicagói tengerészgyalogos, Mac Taylor nyomozó (Gary Sinise) a New York-i rendőrség veteránja, aki szeptemberi terrortámadásban vesztette el a feleségét.</sub-title>
+    <desc>Az egykori chicagói tengerészgyalogos, Mac Taylor nyomozó (Gary Sinise) a New York-i rendőrség veteránja, aki szeptemberi terrortámadásban vesztette el a feleségét. Mac maximálisan szervezett, hatékony, elkötelezett és rendkívül korrekt stílusban vezeti csapatát. Helyettese és egyben legjobb barátja, Stella Bonasera nyomozó (Melina Kanakaredes), aki segít Macnek átvészelni a felesége halálának hatásait, és újjáépíteni a magánéletét, miközben koordinálja azes értelmezésére. Az egykori FBI-ügynök segítségére különösen nagy szükség van, miután Stellát nélkülöznie kell a csapatnak. Director: Norberto Barba. Actors: Gary Sinise (CSI Detective Mac Taylor), Sela Ward (CSI Detective Jo Danville), Carmine Giovinazzo (CSI Detective Danny Messer), Anna Belknap (Lindsay Monroe), Eddie Cahill (Don Flack) (2010)</desc>
+    <rating system="AGE">
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20260629080000 +0200" stop="20260629090000 +0200" channel="prima-cool-sk">
+    <title>CSI: New York-i helyszínelők VII (5)</title>
+    <sub-title>Égből pottyant kincs S07 E05. Egy ékszerrablás során gyilkosság történik. Kiderül, hogy az ügyben érintett az egyik helyszínelő is.</sub-title>
+    <desc>Az egykori chicagói tengerészgyalogos, Mac Taylor nyomozó (Gary Sinise) a New York-i rendőrség veteránja, aki szeptemberi terrortámadásban vesztette el a feleségét. Mac maximálisan szervezett, hatékony, elkötelezett és rendkívül korrekt stílusban vezeti csapatát. Helyettese és egyben legjobb barátja, Stella Bonasera nyomozó (Melina Kanakaredes), aki segít Macnek átvészelni a felesége halálának hatásait, és újjáépíteni a magánéletét, miközben koordinálja azes értelmezésére. Az egykori FBI-ügynök segítségére különösen nagy szükség van, miután Stellát nélkülöznie kell a csapatnak. Director: Nathan Hope. Actors: Gary Sinise (CSI Detective Mac Taylor), Sela Ward (CSI Detective Jo Danville), Carmine Giovinazzo (CSI Detective Danny Messer), Anna Belknap (Lindsay Monroe), Robert Joy (Sid Hammerback) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260629090000 +0200" stop="20260629095500 +0200" channel="prima-cool-sk">
+    <title>A nagy svindli II (10)</title>
+    <sub-title>A nagy csapat S02 E10. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</sub-title>
+    <desc>Neal Caffrey (Matt Bomer), a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke (Tim DeKay) FBI-ügynököt, hogy dolgozzanak össze. Bár ki nem állhatják egymást, egyetlen szót sem hisznek el a másiknak, a párosuk meglepően eredményesnek bizonyul. A bizalmatlanság ellenére kölcsönösen tisztelik egymást. A 2. évad Neal kap egy utolsó lehetőséget. Ha elfogadja Peter ajánlatát, kiengedik és szabadon járhat-kelhet, de csakis nyomkövetővel a lábán. A Hivatal továbbra is fenntartja a gyanút, hogy valójában Neal robbantott, így ha csak egyszer is hibázik, mindent elveszít. Peterre nagy teher hárul, minden eszközzel meg kell akadályoznia Nealt, hogy a saját szakállára nyomozzon. Director: Michael Smith. Actors: Matt Bomer (Neal Caffrey), Tim DeKay (Peter Burke), Willie Garson (Mozzie), Tiffani Thiessen (Elizabeth Burke), Sharif Atkins (Clinton Jones) (2011)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260629095500 +0200" stop="20260629105500 +0200" channel="prima-cool-sk">
+    <title>Knight Rider I (16)</title>
+    <sub-title>A Topáz kód S01 E16. Michael Knight fekete, spéci Pontiac-ján ered a bűnözők nyomába, a megbízások pedig cseppet sem veszélytelenek.</sub-title>
+    <desc>Michael (David Hasselhoff), a kiváló nyomozó egy összeesküvés áldozata lesz, melynek során kis híján meghal. A Jogért és Igazságért Alapítványnak köszönhetően új külsőt és új személyazonosságot kap, melyért cserébe az alapítvány ügyeinek szenteli magát. A veszélyes bevetésekhez társat is kap KITT, a mesterséges intelligenciával rendelkező autó öntudatos, szuperintelligens személyében. Director: Alan Myerson. Actors: David Hasselhoff (Michael Knight), Edward Mulhare (Devon Miles), Patricia McPherson (Bonnie Barstow), Michael Durrell (Paul DeBrett), Jeanna Michaels (Lauren Royce) (1983)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260629105500 +0200" stop="20260629120000 +0200" channel="prima-cool-sk">
+    <title>Knight Rider I (17)</title>
+    <sub-title>Szép, nyugodt kisváros S01 E17. Michael elutazik Alpine Crestbe, és hivatalos nyomozónak álcázva magát egy profi hamisítót vesz üldözőbe.</sub-title>
+    <desc>Michael (David Hasselhoff), a kiváló nyomozó egy összeesküvés áldozata lesz, melynek során kis híján meghal. A Jogért és Igazságért Alapítványnak köszönhetően új külsőt és új személyazonosságot kap, melyért cserébe az alapítvány ügyeinek szenteli magát. A veszélyes bevetésekhez társat is kap KITT, a mesterséges intelligenciával rendelkező autó öntudatos, szuperintelligens személyében. Director: Gilbert Bettman Jr.. Actors: David Hasselhoff (Michael Knight), Edward Mulhare (Devon Miles), Patricia McPherson (Bonnie Barstow), Norman Burton (Barnswell), John Crawford (Sheriff Moore) (1983)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260629120000 +0200" stop="20260629125500 +0200" channel="prima-cool-sk">
+    <title>Castle II (13)</title>
+    <sub-title>A maffia maffiája S02 E13. Meggyilkolják a New York-i ír maffia egyik tagját, és Beckett kezdetben azt gyanítja, hogy a szervezet erős embere likvidáltatta őt.</sub-title>
+    <desc>A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak. Csakhogy Castle alkotói válságba került, nincs egyetlen eredeti sztorija sem, ezért kapóra jön neki, amikor egy ügyben a rendőrség a segítségét kéri. Kapcsolatai révén eléri, hogy a rendőrség tanácsadójaként részt vehessen Kate Beckett (Stana Katic) nyomozónő mellett a nyomozásokban. Ennek azonban Beckett cseppet sem örül, mert Castle idegesítően pimasz, öntelt, irányíthatatlan és gátlástalanul használja kisfiús sármját. A folyton civódó páros a kényszerű közös munka kapcsán számos ügyet megold, miközben egyre jobban megismerik egymást. Director: Thomas J. Wright. Actors: Nathan Fillion (Richard Castle), Susan Sullivan (Martha Rodgers), Molly C. Quinn (Alexis Castle), Jon Huertas (Javier Esposito), Tamala Jones (Lanie Parish) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260629125500 +0200" stop="20260629135000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (10)</title>
+    <sub-title>Késő bánat! S04 E10. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>A tornádó után, amely több házat is a földdel tette egyenlővé, Lynette kétségbeesetten keresi a családját a romok között. Adam véletlenül megtalálja Katherine néhai nagynénjének az üzenetét, amelyből kiderül, hogy felesége korántsem olyan ártatlan. Katherine megsemmisíti a bizonyítékot, ám a lánya megtudja az igazságot. Director: Larry Shaw. Actors: James Denton (Mike Delfino), Teri Hatcher (Susan Delfino), Doug Savant (Tom Scavo), Kyle MacLachlan (Orson Hodge), Dana Delany (Katherine Mayfair) (2008)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260629135000 +0200" stop="20260629145000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (11)</title>
+    <sub-title>Az Úr napja S04 E11. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Gabrielle mindent elkövet, hogy megtalálja Carlos féltve őrzött bank betétjének a számláját, amit a Kajmán-szigeteken vezet, és ennek érdekében még egy halotti tort is bevállal. Susan és Julie rendkívül élvezik, hogy Bree és Orson ideiglenesen a házukban laknak, és mindenről gondoskodnak. Director: David Grossman. Actors: Teri Hatcher (Susan Mayer), Felicity Huffman (Lynette Scavo), Marcia Cross (Bree Hodge), Eva Longoria (Gabrielle Solis), Nicollette Sheridan (Edie Britt) (2008)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260629145000 +0200" stop="20260629155000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (15)</title>
+    <sub-title>Köszönj a múltadnak S02 E15. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: Avi Youabian. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliett Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260629155000 +0200" stop="20260629165000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (16)</title>
+    <sub-title>Búcsú a szerelemtől S02 E16. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: Bronwen Hughes. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliett Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260629165000 +0200" stop="20260629175000 +0200" channel="prima-cool-sk">
+    <title>CSI: Miami helyszínelők VIII (11)</title>
+    <sub-title>Delko a védelemnél S08 E11. Világos nappal megölnek egy nőt az utcán. Calleigh és Ryan üldözőbe veszik a gyanúsítottat, és sikerül is elkapni.</sub-title>
+    <desc>A krimisorozat napjaink Miamijában, Floridában játszódik, illetve Miami Beachen. A Horatio Caine rendőrhadnagy vezette csapat rejtélyes és szokatlan halálesetek körülményeit vizsgálja a lehető legapróbb részletekig, a helyszínen hagyott nyomokból, a gyanúsítottak vallomásainak ellenőrzéséből próbálják kideríteni a tettes személyét és az elkövetés módját. Emellett más bűnügyeket is felgöngyölítenek, és epizódról epizódra bepillanthatunk az egység tagjainak a mindennapi, korántsem megszokott életébe, a nyomozókkal való együttműködés részleteibe. A 8. évad Az Ericet ért támadás után a csapat még jobban összefog, ami különösen Horatiónak fontos. Hogy a jövőben elkerüljék a hasonló eseteket, Horatio nagyobb kontrollt próbál kialakítani, és a saját beosztottjain kívül, mindenkivel szemben bizalmatlanabbá válik. Director: Gina Lamar. Actors: David Caruso (CSI Lieutenant Horatio 'H' Caine), Emily Procter (CSI Detective Calleigh Duquesne), Jonathan Togo (CSI Detective Ryan Wolfe), Rex Linn (Sergeant Frank Tripp), Eva LaRue (Natalia Boa Vista) (2009)</desc>
+    <rating system="AGE">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20260629175000 +0200" stop="20260629185500 +0200" channel="prima-cool-sk">
+    <title>Magnum II (12)</title>
+    <sub-title>Életrajzíró életveszélyben S02 E12. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Az egykori haditengerész, Thomas Sullivan Magnum (Tom Selleck) elfogadja barátja, Robin Masters, a világhírű író meghívását a hawaii otthonába. A luxus birtokon folyamatos a súrlódás Higginsszel, a gondnokkal, ezért Magnum magánnyomozónak áll, és barátai, TC és Rick segítségével a legextrémebb ügyeket is megoldják. Director: Ray Austin. Actors: Tom Selleck (Thomas Magnum), John Hillerman (Jonathan Quayle Higgins), Larry Manetti (Orville 'Rick' Wright), Roger E. Mosley (Theodore 'TC' Calvin), Patch MacKenzie (Virginia Fowler) (1981)</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260629185500 +0200" stop="20260629200000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (13)</title>
+    <sub-title>A nagy sztori S02 E13. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Az egykori haditengerész, Thomas Sullivan Magnum (Tom Selleck) elfogadja barátja, Robin Masters, a világhírű író meghívását a hawaii otthonába. A luxus birtokon folyamatos a súrlódás Higginsszel, a gondnokkal, ezért Magnum magánnyomozónak áll, és barátai, TC és Rick segítségével a legextrémebb ügyeket is megoldják. Director: Robert C. Thompson. Actors: Tom Selleck (Thomas Magnum), John Hillerman (Jonathan Quayle Higgins), Roger E. Mosley (Theodore 'TC' Calvin), Larry Manetti (Orville 'Rick' Wright), Tyne Daly (Kate Sullivan) (1982)</desc>
+    <rating system="AGE">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20260629200000 +0200" stop="20260629205000 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk II (7)</title>
+    <sub-title>PINT S02 E07. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>A polgármester az elmúlt két évben a PINT (Pajkaszegi Ironmen Nemzetközi Triatlon verseny) nevű kamurendezvénnyel markolt fel pályázati pénzt. Ám, mivel idén a minisztériumtól és a sajtótól is kijönnek megnézni az eseményt, kényo mindenkinek, hogy biciklire pattanjon, fusson és... őőő ...téglát hordjon. Director: Kapitány Iván. Actors: Csuja Imre (Polgármester), Lovas Rozi (Erika), Lengyel Tamás (Gyuri), Bánki Gergely (Laci), Schmied Zoltán (Pap) (2018)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260629205000 +0200" stop="20260629220000 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk II (8)</title>
+    <sub-title>Az esküvő S02 E08. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>Az Erika és Gyuri esküvője előtti napon a tökéletesnek hit szervezésben nem várt hibák merülnek fel, melyeket Erika rossz ómenként értelmez. A catering cég az utolsó pillanatban visszalép, Gyuri véletlenül meglátja a menyasszonyi ruhát, Laci ujjára pedig rászorul a jegygyűrű. A lánybúcsú és a legénybúcsú estéjén elsimulni látszanak a problémák, és úgy tűnik, az esküvő a tervek szerint alakulhat. Director: Kapitány Iván. Actors: Csuja Imre (Polgármester), Lovas Rozi (Erika), Lengyel Tamás (Gyuri), Bánki Gergely (Laci), Schmied Zoltán (Pap) (2018)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260629220000 +0200" stop="20260629230000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (17)</title>
+    <sub-title>Az éjszaka szeme S02 E17. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: David Straiton. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliet Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260629230000 +0200" stop="20260630000000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (18)</title>
+    <sub-title>Nehéz az élet S02 E18. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: Peter Weller. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliett Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630000000 +0200" stop="20260630010000 +0200" channel="prima-cool-sk">
+    <title>Castle II (14)</title>
+    <sub-title>Ki lakott a házacskámban? S02 E14. Egy vakációról hazatérő család besurranó csövest talál holtan a lakásban. A férfi a jelek szerint kifigyelte, hogy mikor utaznak el, és addig használta a lakást.</sub-title>
+    <desc>A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak. Csakhogy Castle alkotói válságba került, nincs egyetlen eredeti sztorija sem, ezért kapóra jön neki, amikor egy ügyben a rendőrség a segítségét kéri. Kapcsolatai révén eléri, hogy a rendőrség tanácsadójaként részt vehessen Kate Beckett (Stana Katic) nyomozónő mellett a nyomozásokban. Ennek azonban Beckett cseppet sem örül, mert Castle idegesítően pimasz, öntelt, irányíthatatlan és gátlástalanul használja kisfiús sármját. A folyton civódó páros a kényszerű közös munka kapcsán számos ügyet megold, miközben egyre jobban megismerik egymást. Director: Rosemary Rodriguez. Actors: Nathan Fillion (Richard Castle), Stana Katic (Kate Beckett), Molly C. Quinn (Alexis Castle), Susan Sullivan (Martha Rodgers), Seamus Dever (Kevin Ryan) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630010000 +0200" stop="20260630015000 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (14)</title>
+    <sub-title>Félelmetes szörnyek S09 E14.</sub-title>
+    <desc>Két FBI-ügynök, Fox Mulder (David Duchovny), aki gyerekként találkozott az idegenekkel, és a tudományban hívő Dana Scully (Gillian Anderson) együttes erővel vizsgálják a furcsa és megmagyarázhatatlan ügyeket, és próbálják a maguk módján értelmezni a hihetetlent, miközben rejtett erők akadályozzák az erőfeszítéseiket. Director: Dwight H. Little. Actors: Gillian Anderson (Dana Scully), Robert Patrick (John Doggett), Annabeth Gish (Monica Reyes), Robert E. Beckwith (FBI Cadet), Gavin Fink (Tommy Conlon) (2002)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260630015000 +0200" stop="20260630025500 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (15)</title>
+    <sub-title>Cápaveszély S09 E15.</sub-title>
+    <desc>A Magányos Fegyveresek kénytelenek együtt dolgozni azzal a Morris Fletcherrel, akitől még a saját árnyéka is retteg. Egy halálos vírus készül elszabadulni, és ha nem állítják meg időben, a világ percek alatt összeomlik. A csapatnak nincs ideje vitatkozni, ha túl akarja élni, és Fletcher talán az egyetlen, aki tudja, honnan indult a fertőzés. Director: Cliff Bole. Actors: Gillian Anderson (Dana Scully), Robert Patrick (John Doggett), Annabeth Gish (Monica Reyes), Mitch Pileggi (Walter Skinner), Bruce Harwood (John Fitzgerald Byers) (2002)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260630025500 +0200" stop="20260630035500 +0200" channel="prima-cool-sk">
+    <title>CSI: A helyszínelők XI (21)</title>
+    <sub-title>Cselló és búcsú S11 E21. Dr. Raymond Langston még elszántabban keresi Nate Haskellt, a hírhedt Dick és Jane gyilkost, miután rájön, hogy Haskell elrabolta a helyszínelő exfeleségét, Gloriát.</sub-title>
+    <desc>ok csak akkor vehetik fel velük a versenyt, ha naprakészek. A 11. évad Ray Langston és a sorozatgyilkos Nate Haskell között kiéleződik a harc. Ez már az irodára is hatással van, úgy tűnik, senki sincs már biztonságban. Közben egy fiatal, energikus tűzszerész érkezik a csapathoz Kacey Monahan személyében. Director: Alec Smight. Actors: Marg Helgenberger (CSI Catherine Willows), George Eads (CSI Nick Stokes), Jorja Fox (CSI Sara Sidle), Eric Szmanda (CSI Greg Sanders), Robert David Hall (Chief ME Dr. Al Robbins) (2011)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630035500 +0200" stop="20260630045500 +0200" channel="prima-cool-sk">
+    <title>Magnum II (17)</title>
+    <sub-title>Az éjszaka szeme S02 E17. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: David Straiton. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliet Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630045500 +0200" stop="20260630055500 +0200" channel="prima-cool-sk">
+    <title>Magnum II (18)</title>
+    <sub-title>Nehéz az élet S02 E18. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: Peter Weller. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliett Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630055500 +0200" stop="20260630070000 +0200" channel="prima-cool-sk">
+    <title>A nagy svindli II (10)</title>
+    <sub-title>A nagy csapat S02 E10. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</sub-title>
+    <desc>Neal Caffrey (Matt Bomer), a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke (Tim DeKay) FBI-ügynököt, hogy dolgozzanak össze. Bár ki nem állhatják egymást, egyetlen szót sem hisznek el a másiknak, a párosuk meglepően eredményesnek bizonyul. A bizalmatlanság ellenére kölcsönösen tisztelik egymást. A 2. évad Neal kap egy utolsó lehetőséget. Ha elfogadja Peter ajánlatát, kiengedik és szabadon járhat-kelhet, de csakis nyomkövetővel a lábán. A Hivatal továbbra is fenntartja a gyanút, hogy valójában Neal robbantott, így ha csak egyszer is hibázik, mindent elveszít. Peterre nagy teher hárul, minden eszközzel meg kell akadályoznia Nealt, hogy a saját szakállára nyomozzon. Director: Michael Smith. Actors: Matt Bomer (Neal Caffrey), Tim DeKay (Peter Burke), Willie Garson (Mozzie), Tiffani Thiessen (Elizabeth Burke), Sharif Atkins (Clinton Jones) (2011)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260630070000 +0200" stop="20260630080000 +0200" channel="prima-cool-sk">
+    <title>CSI: New York-i helyszínelők VII (5)</title>
+    <sub-title>Égből pottyant kincs S07 E05. Egy ékszerrablás során gyilkosság történik. Kiderül, hogy az ügyben érintett az egyik helyszínelő is.</sub-title>
+    <desc>Az egykori chicagói tengerészgyalogos, Mac Taylor nyomozó (Gary Sinise) a New York-i rendőrség veteránja, aki szeptemberi terrortámadásban vesztette el a feleségét. Mac maximálisan szervezett, hatékony, elkötelezett és rendkívül korrekt stílusban vezeti csapatát. Helyettese és egyben legjobb barátja, Stella Bonasera nyomozó (Melina Kanakaredes), aki segít Macnek átvészelni a felesége halálának hatásait, és újjáépíteni a magánéletét, miközben koordinálja azes értelmezésére. Az egykori FBI-ügynök segítségére különösen nagy szükség van, miután Stellát nélkülöznie kell a csapatnak. Director: Nathan Hope. Actors: Gary Sinise (CSI Detective Mac Taylor), Sela Ward (CSI Detective Jo Danville), Carmine Giovinazzo (CSI Detective Danny Messer), Anna Belknap (Lindsay Monroe), Robert Joy (Sid Hammerback) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630080000 +0200" stop="20260630085500 +0200" channel="prima-cool-sk">
+    <title>CSI: New York-i helyszínelők VII (6)</title>
+    <sub-title>Ne lépj a startmezőre S07 E06. A csapat nyomozása összekapcsolódik egy fiúkat kereső pár kutatásával.</sub-title>
+    <desc>Az egykori chicagói tengerészgyalogos, Mac Taylor nyomozó (Gary Sinise) a New York-i rendőrség veteránja, aki szeptemberi terrortámadásban vesztette el a feleségét. Mac maximálisan szervezett, hatékony, elkötelezett és rendkívül korrekt stílusban vezeti csapatát. Helyettese és egyben legjobb barátja, Stella Bonasera nyomozó (Melina Kanakaredes), aki segít Macnek átvészelni a felesége halálának hatásait, és újjáépíteni a magánéletét, miközben koordinálja azes értelmezésére. Az egykori FBI-ügynök segítségére különösen nagy szükség van, miután Stellát nélkülöznie kell a csapatnak. Director: David Jackson. Actors: Gary Sinise (CSI Detective Mac Taylor), Sela Ward (CSI Detective Jo Danville), Carmine Giovinazzo (CSI Detective Danny Messer), Anna Belknap (Lindsay Monroe), Robert Joy (Sid Hammerback) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630085500 +0200" stop="20260630095500 +0200" channel="prima-cool-sk">
+    <title>A nagy svindli II (11)</title>
+    <sub-title>Vissza a múltba S02 E11. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</sub-title>
+    <desc>Neal Caffrey (Matt Bomer), a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke (Tim DeKay) FBI-ügynököt, hogy dolgozzanak össze. Bár ki nem állhatják egymást, egyetlen szót sem hisznek el a másiknak, a párosuk meglepően eredményesnek bizonyul. A bizalmatlanság ellenére kölcsönösen tisztelik egymást. A 2. évad Neal kap egy utolsó lehetőséget. Ha elfogadja Peter ajánlatát, kiengedik és szabadon járhat-kelhet, de csakis nyomkövetővel a lábán. A Hivatal továbbra is fenntartja a gyanút, hogy valójában Neal robbantott, így ha csak egyszer is hibázik, mindent elveszít. Peterre nagy teher hárul, minden eszközzel meg kell akadályoznia Nealt, hogy a saját szakállára nyomozzon. Director: John T. Kretchmer. Actors: Matt Bomer (Neal Caffrey), Tim DeKay (Peter Burke), Tiffani Thiessen (Elizabeth Burke), Willie Garson (Mozzie), Sharif Atkins (Clinton Jones) (2011)</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260630095500 +0200" stop="20260630105500 +0200" channel="prima-cool-sk">
+    <title>Knight Rider I (17)</title>
+    <sub-title>Szép, nyugodt kisváros S01 E17. Michael elutazik Alpine Crestbe, és hivatalos nyomozónak álcázva magát egy profi hamisítót vesz üldözőbe.</sub-title>
+    <desc>Michael (David Hasselhoff), a kiváló nyomozó egy összeesküvés áldozata lesz, melynek során kis híján meghal. A Jogért és Igazságért Alapítványnak köszönhetően új külsőt és új személyazonosságot kap, melyért cserébe az alapítvány ügyeinek szenteli magát. A veszélyes bevetésekhez társat is kap KITT, a mesterséges intelligenciával rendelkező autó öntudatos, szuperintelligens személyében. Director: Gilbert Bettman Jr.. Actors: David Hasselhoff (Michael Knight), Edward Mulhare (Devon Miles), Patricia McPherson (Bonnie Barstow), Norman Burton (Barnswell), John Crawford (Sheriff Moore) (1983)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260630105500 +0200" stop="20260630115500 +0200" channel="prima-cool-sk">
+    <title>Knight Rider I (18)</title>
+    <sub-title>Az arany bűvöletében S01 E18. Michael Knight fekete, spéci Pontiac-ján ered a bűnözők nyomába, a megbízások pedig cseppet sem veszélytelenek.</sub-title>
+    <desc>Graham Deauville, a Helios Szövetség vezetője Devon-t kéri fel a náluk elkövetett gyilkosság tettesének kézre kerítésére, miközben a szövetség az idei évben Bonnie-t is beválasztja tagjaként. Michael azonban félti a lányt, s mint kiderül, nem is alaptalanul. A szektaként működő Helios ugyanis drogokkal teljesen elkábítja és átformálja Bonnie tudatát, majd ráveszik, hogy programozza át K.I.T.T.-et, hogy segítsen a szövetségnek elrabolni az aranykészletet. Director: Bernard L. Kowalski. Actors: David Hasselhoff (Michael Knight), Edward Mulhare (Devon Miles), Patricia McPherson (Bonnie Barstow), Theodore Bikel (Graham Deauville), George McDaniel (Peter Stark) (1983)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260630115500 +0200" stop="20260630125500 +0200" channel="prima-cool-sk">
+    <title>Castle II (14)</title>
+    <sub-title>Ki lakott a házacskámban? S02 E14. Egy vakációról hazatérő család besurranó csövest talál holtan a lakásban. A férfi a jelek szerint kifigyelte, hogy mikor utaznak el, és addig használta a lakást.</sub-title>
+    <desc>A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak. Csakhogy Castle alkotói válságba került, nincs egyetlen eredeti sztorija sem, ezért kapóra jön neki, amikor egy ügyben a rendőrség a segítségét kéri. Kapcsolatai révén eléri, hogy a rendőrség tanácsadójaként részt vehessen Kate Beckett (Stana Katic) nyomozónő mellett a nyomozásokban. Ennek azonban Beckett cseppet sem örül, mert Castle idegesítően pimasz, öntelt, irányíthatatlan és gátlástalanul használja kisfiús sármját. A folyton civódó páros a kényszerű közös munka kapcsán számos ügyet megold, miközben egyre jobban megismerik egymást. Director: Rosemary Rodriguez. Actors: Nathan Fillion (Richard Castle), Stana Katic (Kate Beckett), Molly C. Quinn (Alexis Castle), Susan Sullivan (Martha Rodgers), Seamus Dever (Kevin Ryan) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630125500 +0200" stop="20260630135000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (12)</title>
+    <sub-title>A barátok szemében S04 E12. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Gabrielle nehezen alkalmazkodik Carlos vakságához, és próbál előnyt kicsikarni a helyzetből. Susan megdöbben, amikor éjjel Orsont meztelenül találja a nappaliban, magában motyogva. Lynette és Tom meglepődnek, amikor Rick megjelenik és közli, hogy megnyitja saját pizzériáját az utca túloldalán. Director: Larry Shaw. Actors: Felicity Huffman (Lynette Scavo), James Denton (Mike Delfino), Kyle MacLachlan (Orson Hodge), Teri Hatcher (Susan Delfino), Marcia Cross (Bree Hodge) (2008)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630135000 +0200" stop="20260630145000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (13)</title>
+    <sub-title>Helló, kislány! S04 E13. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Mary Alice váratlan halála végigsöpör Akácos köz idillikusnak tűnő, ám sötét titkokat rejtő, gazdagokkal tarkított lakóparkján. A barátnők, Susan, Lynette, Bree és Gabrielle értetlenül állnak a tragédia előtt, és elhatározzák, hogy kiderítik, mi vezette Mary-t erre a végzetes tettre. Director: Bethany Rooney. Actors: Nicollette Sheridan (Edie Britt), Marcia Cross (Bree Hodge), Eva Longoria (Gabrielle Solis), Felicity Huffman (Lynette Scavo), Teri Hatcher (Susan Mayer) (2008)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630145000 +0200" stop="20260630155000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (17)</title>
+    <sub-title>Az éjszaka szeme S02 E17. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: David Straiton. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliet Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630155000 +0200" stop="20260630164500 +0200" channel="prima-cool-sk">
+    <title>Magnum II (18)</title>
+    <sub-title>Nehéz az élet S02 E18. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: Peter Weller. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliett Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630164500 +0200" stop="20260630174500 +0200" channel="prima-cool-sk">
+    <title>CSI: Miami helyszínelők VIII (12)</title>
+    <sub-title>A show vége S08 E12. A világ egyik legnépszerűbb popsztárját, Főnixet felgyújtják a színpadon a legnagyobb őrjöngés közepette.</sub-title>
+    <desc>A krimisorozat napjaink Miamijában, Floridában játszódik, illetve Miami Beachen. A Horatio Caine rendőrhadnagy vezette csapat rejtélyes és szokatlan halálesetek körülményeit vizsgálja a lehető legapróbb részletekig, a helyszínen hagyott nyomokból, a gyanúsítottak vallomásainak ellenőrzéséből próbálják kideríteni a tettes személyét és az elkövetés módját. Emellett más bűnügyeket is felgöngyölítenek, és epizódról epizódra bepillanthatunk az egység tagjainak a mindennapi, korántsem megszokott életébe, a nyomozókkal való együttműködés részleteibe. A 8. évad Az Ericet ért támadás után a csapat még jobban összefog, ami különösen Horatiónak fontos. Hogy a jövőben elkerüljék a hasonló eseteket, Horatio nagyobb kontrollt próbál kialakítani, és a saját beosztottjain kívül, mindenkivel szemben bizalmatlanabbá válik. Director: Sam Hill. Actors: David Caruso (CSI Lieutenant Horatio 'H' Caine), Emily Procter (CSI Detective Calleigh Duquesne), Adam Rodriguez (Eric Delko), Jonathan Togo (CSI Detective Ryan Wolfe), Eva LaRue (Natalia Boa Vista) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630174500 +0200" stop="20260630185000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (13)</title>
+    <sub-title>A nagy sztori S02 E13. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Az egykori haditengerész, Thomas Sullivan Magnum (Tom Selleck) elfogadja barátja, Robin Masters, a világhírű író meghívását a hawaii otthonába. A luxus birtokon folyamatos a súrlódás Higginsszel, a gondnokkal, ezért Magnum magánnyomozónak áll, és barátai, TC és Rick segítségével a legextrémebb ügyeket is megoldják. Director: Robert C. Thompson. Actors: Tom Selleck (Thomas Magnum), John Hillerman (Jonathan Quayle Higgins), Roger E. Mosley (Theodore 'TC' Calvin), Larry Manetti (Orville 'Rick' Wright), Tyne Daly (Kate Sullivan) (1982)</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260630185000 +0200" stop="20260630195500 +0200" channel="prima-cool-sk">
+    <title>Magnum II (14)</title>
+    <sub-title>Személyes ügy S02 E14. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Az egykori haditengerész, Thomas Sullivan Magnum (Tom Selleck) elfogadja barátja, Robin Masters, a világhírű író meghívását a hawaii otthonába. A luxus birtokon folyamatos a súrlódás Higginsszel, a gondnokkal, ezért Magnum magánnyomozónak áll, és barátai, TC és Rick segítségével a legextrémebb ügyeket is megoldják. Director: Robert C. Thompson. Actors: Tom Selleck (Thomas Magnum), John Hillerman (Jonathan Quayle Higgins), Larry Manetti (Orville 'Rick' Wright), Jeff MacKay (Lieutenant McReynolds), Roger E. Mosley (Theodore 'TC' Calvin) (1982)</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260630195500 +0200" stop="20260630205500 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk II (8)</title>
+    <sub-title>Az esküvő S02 E08. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>Az Erika és Gyuri esküvője előtti napon a tökéletesnek hit szervezésben nem várt hibák merülnek fel, melyeket Erika rossz ómenként értelmez. A catering cég az utolsó pillanatban visszalép, Gyuri véletlenül meglátja a menyasszonyi ruhát, Laci ujjára pedig rászorul a jegygyűrű. A lánybúcsú és a legénybúcsú estéjén elsimulni látszanak a problémák, és úgy tűnik, az esküvő a tervek szerint alakulhat. Director: Kapitány Iván. Actors: Csuja Imre (Polgármester), Lovas Rozi (Erika), Lengyel Tamás (Gyuri), Bánki Gergely (Laci), Schmied Zoltán (Pap) (2018)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260630205500 +0200" stop="20260630220000 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk III (1)</title>
+    <sub-title>A titokra fény derül S03 E01. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>Hamarosan kiderül, hogyan végződött Erika és Gyuri esküvője, mert bizony a szertartás nem éppen úgy alakult, ahogy azt Erika szerette volna. A harmadik évad első epizódjában fény derül arra, mi lett a balul sikerült esküvő vége. A szálak pedig természetesen tovább bonyolódnak. Az csak hab a tortán, hogy Károly, a falu polgármestere mindeközben mindent tűvé tesz egy rejtélyes csomagért, amiről kiderül, hogy az iroda széfjében található. A széf kulcsa azonban Erikánál van, aki nincs a közelben. Director: Kapitány Iván. Actors: Csuja Imre (Polgármester), Bánki Gergely (Laci), Bata Éva (Teca), Schmied Zoltán (Pap), Reviczky Gábor (Doktor) (2018)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260630220000 +0200" stop="20260630230000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (19)</title>
+    <sub-title>Győzzön a jobb! S02 E19. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: Rocky Carroll. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliett Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260630230000 +0200" stop="20260701000000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (20)</title>
+    <sub-title>Portyázó leopárd S02 E20. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: Bryan Spicer. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliet Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701000000 +0200" stop="20260701010000 +0200" channel="prima-cool-sk">
+    <title>Castle II (15)</title>
+    <sub-title>Havannából jöttem... S02 E15. Holtan találnak egy Kubából bevándorolt és Amerikában sztárrá vált baseball-játékost, akiről kiderül, hogy nem sokkal korábban Havannában járt.</sub-title>
+    <desc>A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak. Csakhogy Castle alkotói válságba került, nincs egyetlen eredeti sztorija sem, ezért kapóra jön neki, amikor egy ügyben a rendőrség a segítségét kéri. Kapcsolatai révén eléri, hogy a rendőrség tanácsadójaként részt vehessen Kate Beckett (Stana Katic) nyomozónő mellett a nyomozásokban. Ennek azonban Beckett cseppet sem örül, mert Castle idegesítően pimasz, öntelt, irányíthatatlan és gátlástalanul használja kisfiús sármját. A folyton civódó páros a kényszerű közös munka kapcsán számos ügyet megold, miközben egyre jobban megismerik egymást. Director: David Barrett. Actors: Nathan Fillion (Richard Castle), Stana Katic (Kate Beckett), Molly C. Quinn (Alexis Castle), Seamus Dever (Kevin Ryan), Susan Sullivan (Martha Rodgers) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701010000 +0200" stop="20260701015500 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (16)</title>
+    <sub-title>William S09 E16.</sub-title>
+    <desc>Két FBI-ügynök, Fox Mulder (David Duchovny), aki gyerekként találkozott az idegenekkel, és a tudományban hívő Dana Scully (Gillian Anderson) együttes erővel vizsgálják a furcsa és megmagyarázhatatlan ügyeket, és próbálják a maguk módján értelmezni a hihetetlent, miközben rejtett erők akadályozzák az erőfeszítéseiket. Director: David Duchovny. Actors: Gillian Anderson (Dana Scully), Robert Patrick (John Doggett), Annabeth Gish (Monica Reyes), Mitch Pileggi (Walter Skinner), Cyd Strittmatter (Dr. Edwards) (2002)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260701015500 +0200" stop="20260701025500 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (17)</title>
+    <sub-title>A búcsú S09 E17.</sub-title>
+    <desc>Két FBI-ügynök, Fox Mulder (David Duchovny), aki gyerekként találkozott az idegenekkel, és a tudományban hívő Dana Scully (Gillian Anderson) együttes erővel vizsgálják a furcsa és megmagyarázhatatlan ügyeket, és próbálják a maguk módján értelmezni a hihetetlent, miközben rejtett erők akadályozzák az erőfeszítéseiket. Director: Kim Manners. Actors: Gillian Anderson (Dana Scully), Robert Patrick (John Doggett), Annabeth Gish (Monica Reyes), Cary Elwes (FBI Assistant Director Brad Follmer), Victoria Gallegos (Follmer's Assistant) (2002)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260701025500 +0200" stop="20260701040000 +0200" channel="prima-cool-sk">
+    <title>CSI: A helyszínelők XI (22)</title>
+    <sub-title>Egy sötét házban S11 E22. Több éves üldözés és számtalan gyilkosság után Langston szembekerül a sorozatgyilkos Nate Haskell-lel, mégpedig abban a házban, ahol a férfi ámokfutása elkezdődött.</sub-title>
+    <desc>ok csak akkor vehetik fel velük a versenyt, ha naprakészek. A 11. évad Ray Langston és a sorozatgyilkos Nate Haskell között kiéleződik a harc. Ez már az irodára is hatással van, úgy tűnik, senki sincs már biztonságban. Közben egy fiatal, energikus tűzszerész érkezik a csapathoz Kacey Monahan személyében. Director: Jeffrey G. Hunt. Actors: Marg Helgenberger (CSI Catherine Willows), George Eads (CSI Nick Stokes), Jorja Fox (CSI Sara Sidle), Eric Szmanda (CSI Greg Sanders), Robert David Hall (Chief ME Dr. Al Robbins) (2011)</desc>
+    <rating system="AGE">
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20260701040000 +0200" stop="20260701044500 +0200" channel="prima-cool-sk">
+    <title>Magnum II (19)</title>
+    <sub-title>Győzzön a jobb! S02 E19. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: Rocky Carroll. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliett Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701044500 +0200" stop="20260701053000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (20)</title>
+    <sub-title>Portyázó leopárd S02 E20. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: Bryan Spicer. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliet Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701053000 +0200" stop="20260701061500 +0200" channel="prima-cool-sk">
+    <title>Castle II (15)</title>
+    <sub-title>Havannából jöttem... S02 E15. Holtan találnak egy Kubából bevándorolt és Amerikában sztárrá vált baseball-játékost, akiről kiderül, hogy nem sokkal korábban Havannában járt.</sub-title>
+    <desc>A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak. Csakhogy Castle alkotói válságba került, nincs egyetlen eredeti sztorija sem, ezért kapóra jön neki, amikor egy ügyben a rendőrség a segítségét kéri. Kapcsolatai révén eléri, hogy a rendőrség tanácsadójaként részt vehessen Kate Beckett (Stana Katic) nyomozónő mellett a nyomozásokban. Ennek azonban Beckett cseppet sem örül, mert Castle idegesítően pimasz, öntelt, irányíthatatlan és gátlástalanul használja kisfiús sármját. A folyton civódó páros a kényszerű közös munka kapcsán számos ügyet megold, miközben egyre jobban megismerik egymást. Director: David Barrett. Actors: Nathan Fillion (Richard Castle), Stana Katic (Kate Beckett), Molly C. Quinn (Alexis Castle), Seamus Dever (Kevin Ryan), Susan Sullivan (Martha Rodgers) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701061500 +0200" stop="20260701070000 +0200" channel="prima-cool-sk">
+    <title>A nagy svindli II (11)</title>
+    <sub-title>Vissza a múltba S02 E11. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</sub-title>
+    <desc>Neal Caffrey (Matt Bomer), a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke (Tim DeKay) FBI-ügynököt, hogy dolgozzanak össze. Bár ki nem állhatják egymást, egyetlen szót sem hisznek el a másiknak, a párosuk meglepően eredményesnek bizonyul. A bizalmatlanság ellenére kölcsönösen tisztelik egymást. A 2. évad Neal kap egy utolsó lehetőséget. Ha elfogadja Peter ajánlatát, kiengedik és szabadon járhat-kelhet, de csakis nyomkövetővel a lábán. A Hivatal továbbra is fenntartja a gyanút, hogy valójában Neal robbantott, így ha csak egyszer is hibázik, mindent elveszít. Peterre nagy teher hárul, minden eszközzel meg kell akadályoznia Nealt, hogy a saját szakállára nyomozzon. Director: John T. Kretchmer. Actors: Matt Bomer (Neal Caffrey), Tim DeKay (Peter Burke), Tiffani Thiessen (Elizabeth Burke), Willie Garson (Mozzie), Sharif Atkins (Clinton Jones) (2011)</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260701070000 +0200" stop="20260701075000 +0200" channel="prima-cool-sk">
+    <title>CSI: New York-i helyszínelők VII (6)</title>
+    <sub-title>Ne lépj a startmezőre S07 E06. A csapat nyomozása összekapcsolódik egy fiúkat kereső pár kutatásával.</sub-title>
+    <desc>Az egykori chicagói tengerészgyalogos, Mac Taylor nyomozó (Gary Sinise) a New York-i rendőrség veteránja, aki szeptemberi terrortámadásban vesztette el a feleségét. Mac maximálisan szervezett, hatékony, elkötelezett és rendkívül korrekt stílusban vezeti csapatát. Helyettese és egyben legjobb barátja, Stella Bonasera nyomozó (Melina Kanakaredes), aki segít Macnek átvészelni a felesége halálának hatásait, és újjáépíteni a magánéletét, miközben koordinálja azes értelmezésére. Az egykori FBI-ügynök segítségére különösen nagy szükség van, miután Stellát nélkülöznie kell a csapatnak. Director: David Jackson. Actors: Gary Sinise (CSI Detective Mac Taylor), Sela Ward (CSI Detective Jo Danville), Carmine Giovinazzo (CSI Detective Danny Messer), Anna Belknap (Lindsay Monroe), Robert Joy (Sid Hammerback) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701075000 +0200" stop="20260701084500 +0200" channel="prima-cool-sk">
+    <title>CSI: New York-i helyszínelők VII (7)</title>
+    <sub-title>Lesben S07 E07. Különösen brutális bűncselekmény-hullám árasztja el a várost. Mac kötelességtudata összeütközésbe kerül a felettesei által megkívánt módszerekkel.</sub-title>
+    <desc>Az egykori chicagói tengerészgyalogos, Mac Taylor nyomozó (Gary Sinise) a New York-i rendőrség veteránja, aki szeptemberi terrortámadásban vesztette el a feleségét. Mac maximálisan szervezett, hatékony, elkötelezett és rendkívül korrekt stílusban vezeti csapatát. Helyettese és egyben legjobb barátja, Stella Bonasera nyomozó (Melina Kanakaredes), aki segít Macnek átvészelni a felesége halálának hatásait, és újjáépíteni a magánéletét, miközben koordinálja azes értelmezésére. Az egykori FBI-ügynök segítségére különösen nagy szükség van, miután Stellát nélkülöznie kell a csapatnak. Director: Alex Zakrzewski. Actors: Sela Ward (Jo Danville), Gary Sinise (Mac Taylor), Carmine Giovinazzo (Danny Messer), Anna Belknap (Lindsay Monroe), Eddie Cahill (Don Flack) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701084500 +0200" stop="20260701094500 +0200" channel="prima-cool-sk">
+    <title>A nagy svindli II (12)</title>
+    <sub-title>Kaland Burmában S02 E12. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</sub-title>
+    <desc>Neal Caffrey (Matt Bomer), a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke (Tim DeKay) FBI-ügynököt, hogy dolgozzanak össze. Bár ki nem állhatják egymást, egyetlen szót sem hisznek el a másiknak, a párosuk meglepően eredményesnek bizonyul. A bizalmatlanság ellenére kölcsönösen tisztelik egymást. A 2. évad Neal kap egy utolsó lehetőséget. Ha elfogadja Peter ajánlatát, kiengedik és szabadon járhat-kelhet, de csakis nyomkövetővel a lábán. A Hivatal továbbra is fenntartja a gyanút, hogy valójában Neal robbantott, így ha csak egyszer is hibázik, mindent elveszít. Peterre nagy teher hárul, minden eszközzel meg kell akadályoznia Nealt, hogy a saját szakállára nyomozzon. Director: John T. Kretchmer. Actors: Matt Bomer (Neal Caffrey), Tim DeKay (Peter Burke), Willie Garson (Mozzie), Tiffani Thiessen (Elizabeth Burke), Sharif Atkins (Clinton Jones) (2011)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260701094500 +0200" stop="20260701104500 +0200" channel="prima-cool-sk">
+    <title>Knight Rider I (18)</title>
+    <sub-title>Az arany bűvöletében S01 E18. Michael Knight fekete, spéci Pontiac-ján ered a bűnözők nyomába, a megbízások pedig cseppet sem veszélytelenek.</sub-title>
+    <desc>Graham Deauville, a Helios Szövetség vezetője Devon-t kéri fel a náluk elkövetett gyilkosság tettesének kézre kerítésére, miközben a szövetség az idei évben Bonnie-t is beválasztja tagjaként. Michael azonban félti a lányt, s mint kiderül, nem is alaptalanul. A szektaként működő Helios ugyanis drogokkal teljesen elkábítja és átformálja Bonnie tudatát, majd ráveszik, hogy programozza át K.I.T.T.-et, hogy segítsen a szövetségnek elrabolni az aranykészletet. Director: Bernard L. Kowalski. Actors: David Hasselhoff (Michael Knight), Edward Mulhare (Devon Miles), Patricia McPherson (Bonnie Barstow), Theodore Bikel (Graham Deauville), George McDaniel (Peter Stark) (1983)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260701104500 +0200" stop="20260701115000 +0200" channel="prima-cool-sk">
+    <title>Knight Rider I (19)</title>
+    <sub-title>Fehér madár S01 E19. Michael az újságokból értesül arról, hogy hajdani mennyasszonyát, Stefanie Mason-t sikkasztás vádjával letartoztatták.</sub-title>
+    <desc>Michael (David Hasselhoff), a kiváló nyomozó egy összeesküvés áldozata lesz, melynek során kis híján meghal. A Jogért és Igazságért Alapítványnak köszönhetően új külsőt és új személyazonosságot kap, melyért cserébe az alapítvány ügyeinek szenteli magát. A veszélyes bevetésekhez társat is kap KITT, a mesterséges intelligenciával rendelkező autó öntudatos, szuperintelligens személyében. Director: Winrich Kolbe. Actors: David Hasselhoff (Michael Knight), Edward Mulhare (Devon Miles), Patricia McPherson (Bonnie Barstow), Catherine Hickland (Stephanie 'Stevie' Mason), Bert Freed (Anthony Solan) (1983)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260701115000 +0200" stop="20260701124500 +0200" channel="prima-cool-sk">
+    <title>Castle II (15)</title>
+    <sub-title>Havannából jöttem... S02 E15. Holtan találnak egy Kubából bevándorolt és Amerikában sztárrá vált baseball-játékost, akiről kiderül, hogy nem sokkal korábban Havannában járt.</sub-title>
+    <desc>A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak. Csakhogy Castle alkotói válságba került, nincs egyetlen eredeti sztorija sem, ezért kapóra jön neki, amikor egy ügyben a rendőrség a segítségét kéri. Kapcsolatai révén eléri, hogy a rendőrség tanácsadójaként részt vehessen Kate Beckett (Stana Katic) nyomozónő mellett a nyomozásokban. Ennek azonban Beckett cseppet sem örül, mert Castle idegesítően pimasz, öntelt, irányíthatatlan és gátlástalanul használja kisfiús sármját. A folyton civódó páros a kényszerű közös munka kapcsán számos ügyet megold, miközben egyre jobban megismerik egymást. Director: David Barrett. Actors: Nathan Fillion (Richard Castle), Stana Katic (Kate Beckett), Molly C. Quinn (Alexis Castle), Seamus Dever (Kevin Ryan), Susan Sullivan (Martha Rodgers) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701124500 +0200" stop="20260701134000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (14)</title>
+    <sub-title>Nyíló ajtók S04 E14. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Mary Alice váratlan halála végigsöpör Akácos köz idillikusnak tűnő, ám sötét titkokat rejtő, gazdagokkal tarkított lakóparkján. A barátnők, Susan, Lynette, Bree és Gabrielle értetlenül állnak a tragédia előtt, és elhatározzák, hogy kiderítik, mi vezette Mary-t erre a végzetes tettre. Director: David Grossman. Actors: James Denton (Mike Delfino), Kyle MacLachlan (Orson Hodge), Marcia Cross (Bree Hodge), Eva Longoria (Gabrielle Solis), Nicollette Sheridan (Edie Britt) (2008)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701134000 +0200" stop="20260701144000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (15)</title>
+    <sub-title>Majd a mama megmondja! S04 E15. Gabrielle és Carlos végre megtudják az igazságot Ellie valódi munkájáról, és azt is felfedezik, hogy a rendőrség már Ellie és drogkereskedő hálózatának nyomában van.</sub-title>
+    <desc>Mary Alice váratlan halála végigsöpör Akácos köz idillikusnak tűnő, ám sötét titkokat rejtő, gazdagokkal tarkított lakóparkján. A barátnők, Susan, Lynette, Bree és Gabrielle értetlenül állnak a tragédia előtt, és elhatározzák, hogy kiderítik, mi vezette Mary-t erre a végzetes tettre. Director: David Warren. Actors: Teri Hatcher (Susan Delfino), James Denton (Mike Delfino), Kyle MacLachlan (Orson Hodge), Nicollette Sheridan (Edie Britt), Marcia Cross (Bree Hodge) (2008)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701144000 +0200" stop="20260701154000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (19)</title>
+    <sub-title>Győzzön a jobb! S02 E19. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: Rocky Carroll. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliett Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701154000 +0200" stop="20260701164500 +0200" channel="prima-cool-sk">
+    <title>Magnum II (20)</title>
+    <sub-title>Portyázó leopárd S02 E20. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 2. évad Magnum és Higgins között nem várható békekötés, de abban egyformák, hogy rendkívül gyorsan és ügyesen keverednek bajba. A gyönyörű sziget vonzza a nagystílű bűnözőket, akik nemcsak nyaralni érkeznek. Magnum rendíthetetlenül a nyomukban van Higginsszel az oldalán, ám új korszak köszönt be. Egy láthatatlan ellenség vadászatot indít ellene, és ezúttal T.C. és Rick, két barátja sincs biztonságban. Director: Bryan Spicer. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliet Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260701164500 +0200" stop="20260701174500 +0200" channel="prima-cool-sk">
+    <title>CSI: Miami helyszínelők IX (1)</title>
+    <sub-title>Zuhanás S09 E01.</sub-title>
+    <desc>A helyszínelők vezetője Horatio Caine (David Caruso) rendőrhadnagy, akinek a testvére bevetés közben meghalt. A miami helyszínelők az ő vezetésével és megérzéseire támaszkodva továbbra is a rejtélyes és szokatlan halálesetek körülményeit vizsgálják a lehető legapróbb részletekig, a helyszínen hagyott nyomokból és a gyanúsítottak vallomásainak ellenőrzéséből. A 9. évad Jesse Cardoza esete és a labor elleni merénylet alaposan megrázza a csapatot. Horatio mindent elkövet, hogy emberei biztonságban legyenek, ám a városban egyre jobban elszaporodnak a gyilkosságok, és új ellenséggel találják szembe magukat. Director: Sam Hill. Actors: David Caruso (Horatio Caine), Emily Procter (Calleigh Duquesne), Adam Rodriguez (Eric Delko), Jonathan Togo (Ryan Wolfe), Eva LaRue (Natalia Boa Vista) (2010)</desc>
+    <rating system="AGE">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20260701174500 +0200" stop="20260701185000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (14)</title>
+    <sub-title>Személyes ügy S02 E14. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Az egykori haditengerész, Thomas Sullivan Magnum (Tom Selleck) elfogadja barátja, Robin Masters, a világhírű író meghívását a hawaii otthonába. A luxus birtokon folyamatos a súrlódás Higginsszel, a gondnokkal, ezért Magnum magánnyomozónak áll, és barátai, TC és Rick segítségével a legextrémebb ügyeket is megoldják. Director: Robert C. Thompson. Actors: Tom Selleck (Thomas Magnum), John Hillerman (Jonathan Quayle Higgins), Larry Manetti (Orville 'Rick' Wright), Jeff MacKay (Lieutenant McReynolds), Roger E. Mosley (Theodore 'TC' Calvin) (1982)</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260701185000 +0200" stop="20260701195500 +0200" channel="prima-cool-sk">
+    <title>Magnum II (15)</title>
+    <sub-title>Próbálj emlékezni S02 E15. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Az egykori haditengerész, Thomas Sullivan Magnum (Tom Selleck) elfogadja barátja, Robin Masters, a világhírű író meghívását a hawaii otthonába. A luxus birtokon folyamatos a súrlódás Higginsszel, a gondnokkal, ezért Magnum magánnyomozónak áll, és barátai, TC és Rick segítségével a legextrémebb ügyeket is megoldják. Director: Michael Vejar. Actors: Tom Selleck (Magnum), John Hillerman (Higgins), Larry Manetti (Orville 'Rick' Wright), Roger E. Mosley (Theodore 'TC' Calvin), Mark Withers (Dave Gilbert) (1982)</desc>
+    <rating system="AGE">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20260701195500 +0200" stop="20260701205500 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk III (1)</title>
+    <sub-title>A titokra fény derül S03 E01. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>Hamarosan kiderül, hogyan végződött Erika és Gyuri esküvője, mert bizony a szertartás nem éppen úgy alakult, ahogy azt Erika szerette volna. A harmadik évad első epizódjában fény derül arra, mi lett a balul sikerült esküvő vége. A szálak pedig természetesen tovább bonyolódnak. Az csak hab a tortán, hogy Károly, a falu polgármestere mindeközben mindent tűvé tesz egy rejtélyes csomagért, amiről kiderül, hogy az iroda széfjében található. A széf kulcsa azonban Erikánál van, aki nincs a közelben. Director: Kapitány Iván. Actors: Csuja Imre (Polgármester), Bánki Gergely (Laci), Bata Éva (Teca), Schmied Zoltán (Pap), Reviczky Gábor (Doktor) (2018)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260701205500 +0200" stop="20260701220000 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk III (2)</title>
+    <sub-title>A disznóvágás S03 E02. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>Pajkaszeg a kampányfőnök ("Hogyishívják") érkezésére készül. Károly szeretne kitenni magáért, ezért kitalálja, hogy vágjanak disznót. Mivel azonban költeni nem akar, a három közmunkást bízza meg a disznó beszerzésével. Szifoenybe venni. Mindeközben Szifon, Baki és Matyi a pajkaréti polgármester házi kedvencként tartott disznaját lopják el... Director: Kapitány Iván. Actors: Csuja Imre (Polgármester), Bánki Gergely (Laci), Bata Éva (Teca), Schmied Zoltán (Pap), Reviczky Gábor (Doktor) (2018)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260701220000 +0200" stop="20260701230000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (1)</title>
+    <sub-title>Dupla kockázat S03 E01. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 3. évad Minden megváltozik Robin Masters idilli birtokán, amikor Magnum kérésére a mit sem sejtő Higgins lesz a birtok új tulajdonosa. Ez nagy kihívás elé állítja a párost. Higginsnek és Magnumnak sokkal több ügyet kell elvállalnia ahhoz, hogy fenn tudják tartani a birtokot és a hozzá tartozó luxusautókat. Ráadásul a gazdagság mellé nemcsak több munkát, hanem még egy titokzatos megfigyelőt is kaptak, aki rendíthetetlenül követi őket mindenhova. Director: Bryan Spicer. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliett Higgins), Zachary Knighton (Rick; Orville Wright), Stephen Hill (TC; Theodore Calvin), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20260701230000 +0200" stop="20260702000000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (2)</title>
+    <sub-title>A potyautas S03 E02. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 3. évad Minden megváltozik Robin Masters idilli birtokán, amikor Magnum kérésére a mit sem sejtő Higgins lesz a birtok új tulajdonosa. Ez nagy kihívás elé állítja a párost. Higginsnek és Magnumnak sokkal több ügyet kell elvállalnia ahhoz, hogy fenn tudják tartani a birtokot és a hozzá tartozó luxusautókat. Ráadásul a gazdagság mellé nemcsak több munkát, hanem még egy titokzatos megfigyelőt is kaptak, aki rendíthetetlenül követi őket mindenhova. Director: Bryan Spicer. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliett Higgins), Zachary Knighton (Rick), Stephen Hill (TC), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260702000000 +0200" stop="20260702010000 +0200" channel="prima-cool-sk">
+    <title>Castle II (16)</title>
+    <sub-title>Játék határok nélkül S02 E16. A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak.</sub-title>
+    <desc>A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak. Csakhogy Castle alkotói válságba került, nincs egyetlen eredeti sztorija sem, ezért kapóra jön neki, amikor egy ügyben a rendőrség a segítségét kéri. Kapcsolatai révén eléri, hogy a rendőrség tanácsadójaként részt vehessen Kate Beckett (Stana Katic) nyomozónő mellett a nyomozásokban. Ennek azonban Beckett cseppet sem örül, mert Castle idegesítően pimasz, öntelt, irányíthatatlan és gátlástalanul használja kisfiús sármját. A folyton civódó páros a kényszerű közös munka kapcsán számos ügyet megold, miközben egyre jobban megismerik egymást. Director: Thomas J. Wright. Actors: Nathan Fillion (Richard Castle), Stana Katic (Kate Beckett), Molly C. Quinn (Alexis Castle), Seamus Dever (Kevin Ryan), Susan Sullivan (Martha Rodgers) (2010)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260702010000 +0200" stop="20260702015500 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (18)</title>
+    <sub-title>Boldog napok S09 E18.</sub-title>
+    <desc>Reyes és Doggett két gyilkosságot vizsgálnak, amelyek mind ahhoz a házhoz kötődnek, amely bizonyos időpontokban átváltozik a Brady Bunch ikonikus otthonává. A valóság torzul, az idő megbicsaklik, és a ház mintha saját akarattal rendelkezne. A nyomozók hamar rájönnek, hogy nem a házban történtek, hanem a ház maga a rejtély. Director: Vince Gilligan. Actors: Gillian Anderson (Dana Scully), Robert Patrick (John Doggett), Annabeth Gish (Monica Reyes), Mitch Pileggi (Walter Skinner), Michael Emerson (Oliver Martin) (2002)</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260702015500 +0200" stop="20260702025500 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (19)</title>
+    <sub-title>Az igazság 1. rész S09 E19.</sub-title>
+    <desc>Két FBI-ügynök, Fox Mulder (David Duchovny), aki gyerekként találkozott az idegenekkel, és a tudományban hívő Dana Scully (Gillian Anderson) együttes erővel vizsgálják a furcsa és megmagyarázhatatlan ügyeket, és próbálják a maguk módján értelmezni a hihetetlent, miközben rejtett erők akadályozzák az erőfeszítéseiket. Director: Kim Manners. Actors: David Duchovny (Fox Mulder), Gillian Anderson (Dana Scully), Robert Patrick (John Doggett), Annabeth Gish (Monica Reyes), Mitch Pileggi (Walter Skinner) (2002)</desc>
+    <rating system="AGE">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20260702025500 +0200" stop="20260702035500 +0200" channel="prima-cool-sk">
+    <title>CSI: A helyszínelők XII (1)</title>
+    <sub-title>73 másodperc S12 E01. Egy hotelben történt értelmetlen és kaotikus lövöldözés után csak két hulla marad, és sok egymásnak ellentmondó bizonyíték, szemtanú viszont egy sem.</sub-title>
+    <desc>ok csak akkor vehetik fel velük a versenyt, ha naprakészek. Director: Alec Smight. Actors: Ted Danson (CSI D.B. Russell), Marg Helgenberger (CSI Catherine Willows), George Eads (CSI Nick Stokes), Paul Guilfoyle (Captain Jim Brass), Jorja Fox (CSI Sara Sidle) (2011)</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260702035500 +0200" stop="20260702044000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (1)</title>
+    <sub-title>Dupla kockázat S03 E01. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Egy életérzés. Ez a megújult sorozat, a Magnum P.I. varázsereje. A legendás Tom Selleck által megformált szerepben a szuperhős filmek egyik sztárját, Jay Hernandezt láthatjuk, aki számára a bajusz nem szent, a sármja a piros Ferrarin kívül a szeme csillogásában, viselkedésének lazaságában, briliáns észjárásában és lehengerlő humorában rejlik. Mindez persze csak Higgins segítségével működik, aki az újratöltött Magnumban Juliett névre is hallgat, ugyanis a korábban sótlan karakter egy forróvérű szőke szépség formájában kel életre Perdita Weeks alakításában. A merész vállalkozás bevált, Higgins Juliettként valóban újjászületik, és izgalmasan felpörgeti a múlt századi tempót. Csak úgy süvítenek a golyók a fejünk mellett a páros puskaporos szócsatáiban, amelyhez a kiegyensúlyozott hátteret a harmadik kultikus szereplő, TC biztosítja, Stephen Hill megformálásában. A 3. évad Minden megváltozik Robin Masters idilli birtokán, amikor Magnum kérésére a mit sem sejtő Higgins lesz a birtok új tulajdonosa. Ez nagy kihívás elé állítja a párost. Higginsnek és Magnumnak sokkal több ügyet kell elvállalnia ahhoz, hogy fenn tudják tartani a birtokot és a hozzá tartozó luxusautókat. Ráadásul a gazdagság mellé nemcsak több munkát, hanem még egy titokzatos megfigyelőt is kaptak, aki rendíthetetlenül követi őket mindenhova. Director: Bryan Spicer. Actors: Jay Hernandez (Thomas Magnum), Perdita Weeks (Juliett Higgins), Zachary Knighton (Rick; Orville Wright), Stephen Hill (TC; Theodore Calvin), Amy Hill (Kumu) (2020)</desc>
+    <rating system="AGE">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20260702044000 +0200" stop="20260702053000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (2)</title>
+    <sub-title>A potyautas S03 E02. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>A potyautas S03 E02. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260702053000 +0200" stop="20260702061000 +0200" channel="prima-cool-sk">
+    <title>Castle II (16)</title>
+    <sub-title>Játék határok nélkül S02 E16. A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak.</sub-title>
+    <desc>Játék határok nélkül S02 E16. A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260702061000 +0200" stop="20260702070000 +0200" channel="prima-cool-sk">
+    <title>A nagy svindli II (12)</title>
+    <sub-title>Kaland Burmában S02 E12. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</sub-title>
+    <desc>Kaland Burmában S02 E12. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260702070000 +0200" stop="20260702071000 +0200" channel="prima-cool-sk">
+    <title>Nevess csak! XIX (2)</title>
+    <sub-title>S19 E02. Poén poén hátán a mit sem sejtő, hétköznapi emberek közt rejtett kamerával forgatott sorozatban. Vigyázat, kandikamera indul! - Te pedig Nevess csak!</sub-title>
+    <desc>S19 E02. Poén poén hátán a mit sem sejtő, hétköznapi emberek közt rejtett kamerával forgatott sorozatban. Vigyázat, kandikamera indul! - Te pedig Nevess csak!</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260702071000 +0200" stop="20260702075500 +0200" channel="prima-cool-sk">
+    <title>CSI: New York-i helyszínelők VII (7)</title>
+    <sub-title>Lesben S07 E07. Különösen brutális bűncselekmény-hullám árasztja el a várost. Mac kötelességtudata összeütközésbe kerül a felettesei által megkívánt módszerekkel.</sub-title>
+    <desc>Lesben S07 E07. Különösen brutális bűncselekmény-hullám árasztja el a várost. Mac kötelességtudata összeütközésbe kerül a felettesei által megkívánt módszerekkel.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260702075500 +0200" stop="20260702085500 +0200" channel="prima-cool-sk">
+    <title>CSI: New York-i helyszínelők VII (8)</title>
+    <sub-title>Dermesztő rémület S07 E08. Egy nő holttestének vizsgálata során kiderül, hogy a nő halálát egy parkban, futás közben halálos rémület okozta.</sub-title>
+    <desc>Dermesztő rémület S07 E08. Egy nő holttestének vizsgálata során kiderül, hogy a nő halálát egy parkban, futás közben halálos rémület okozta.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260702085500 +0200" stop="20260702095000 +0200" channel="prima-cool-sk">
+    <title>A nagy svindli II (13)</title>
+    <sub-title>Róka fogta csuka S02 E13. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</sub-title>
+    <desc>Róka fogta csuka S02 E13. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260702095000 +0200" stop="20260702105500 +0200" channel="prima-cool-sk">
+    <title>Knight Rider I (19)</title>
+    <sub-title>Fehér madár S01 E19. Michael az újságokból értesül arról, hogy hajdani mennyasszonyát, Stefanie Mason-t sikkasztás vádjával letartoztatták.</sub-title>
+    <desc>Fehér madár S01 E19. Michael az újságokból értesül arról, hogy hajdani mennyasszonyát, Stefanie Mason-t sikkasztás vádjával letartoztatták.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260702105500 +0200" stop="20260702115500 +0200" channel="prima-cool-sk">
+    <title>Knight Rider I (20)</title>
+    <sub-title>Kamionos kaland S01 E20. Egy rendkívül érzékeny tecno-szállítmányt lopnak el Új-Mexikóban.</sub-title>
+    <desc>Kamionos kaland S01 E20. Egy rendkívül érzékeny tecno-szállítmányt lopnak el Új-Mexikóban.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260702115500 +0200" stop="20260702125000 +0200" channel="prima-cool-sk">
+    <title>Castle II (16)</title>
+    <sub-title>Játék határok nélkül S02 E16. A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak.</sub-title>
+    <desc>Játék határok nélkül S02 E16. A krimi koronázatlan királya, Richard Castle (Nathan Fillion) az egyik legsikeresebb író, akitől újabb remekműveket várnak.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260702125000 +0200" stop="20260702135000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (16)</title>
+    <sub-title>Nomen est Omen S04 E16. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Nomen est Omen S04 E16. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260702135000 +0200" stop="20260702145000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek V (1)</title>
+    <sub-title>Röpül az idő... S05 E01. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Röpül az idő... S05 E01. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260702145000 +0200" stop="20260702155000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (1)</title>
+    <sub-title>Dupla kockázat S03 E01. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Dupla kockázat S03 E01. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</desc>
+    <rating system="AGE">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20260702155000 +0200" stop="20260702165000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (2)</title>
+    <sub-title>A potyautas S03 E02. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>A potyautas S03 E02. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260702165000 +0200" stop="20260702175000 +0200" channel="prima-cool-sk">
+    <title>CSI: Miami helyszínelők IX (2)</title>
+    <sub-title>Hirtelen halál S09 E02. A helyszínelők vezetője Horatio Caine (David Caruso) rendőrhadnagy, akinek a testvére bevetés közben meghalt.</sub-title>
+    <desc>Hirtelen halál S09 E02. A helyszínelők vezetője Horatio Caine (David Caruso) rendőrhadnagy, akinek a testvére bevetés közben meghalt.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260702175000 +0200" stop="20260702185500 +0200" channel="prima-cool-sk">
+    <title>Magnum II (15)</title>
+    <sub-title>Próbálj emlékezni S02 E15. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Próbálj emlékezni S02 E15. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</desc>
+    <rating system="AGE">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20260702185500 +0200" stop="20260702200000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (16)</title>
+    <sub-title>Olasz nyaklánc S02 E16. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Olasz nyaklánc S02 E16. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260702200000 +0200" stop="20260702205500 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk III (2)</title>
+    <sub-title>A disznóvágás S03 E02. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>A disznóvágás S03 E02. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260702205500 +0200" stop="20260702220000 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk III (3)</title>
+    <sub-title>A lőgyakorlat S03 E03. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>A lőgyakorlat S03 E03. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260702220000 +0200" stop="20260702230000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (3)</title>
+    <sub-title>Rosszkor rossz helyen S03 E03. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Rosszkor rossz helyen S03 E03. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260702230000 +0200" stop="20260703000000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (4)</title>
+    <sub-title>Adok-kapok S03 E04. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Adok-kapok S03 E04. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</desc>
+    <rating system="AGE">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20260703000000 +0200" stop="20260703010000 +0200" channel="prima-cool-sk">
+    <title>Castle II (17)</title>
+    <sub-title>Golyóba zárt üzenet S02 E17. Sorozatgyilkos szedi áldozatait New York különböző pontjain, aki hátborzongató módon üzen a Castle által kitalált Nikki Heat nyomozónak: az áldozatokba lőtt golyókkal hagy jeleket.</sub-title>
+    <desc>Golyóba zárt üzenet S02 E17. Sorozatgyilkos szedi áldozatait New York különböző pontjain, aki hátborzongató módon üzen a Castle által kitalált Nikki Heat nyomozónak: az áldozatokba lőtt golyókkal hagy jeleket.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260703010000 +0200" stop="20260703015500 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (20)</title>
+    <sub-title>Az igazság 2. rész S09 E20.</sub-title>
+    <desc>Az igazság 2. rész S09 E20.</desc>
+    <rating system="AGE">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20260703015500 +0200" stop="20260703025500 +0200" channel="prima-cool-sk">
+    <title>X-akták X (1)</title>
+    <sub-title>Az én harcom 1. rész S10 E01.</sub-title>
+    <desc>Az én harcom 1. rész S10 E01.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260703025500 +0200" stop="20260703035500 +0200" channel="prima-cool-sk">
+    <title>CSI: A helyszínelők XII (2)</title>
+    <sub-title>Árulkodó szívek S12 E02.</sub-title>
+    <desc>Árulkodó szívek S12 E02.</desc>
+    <rating system="AGE">
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20260703035500 +0200" stop="20260703044000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (3)</title>
+    <sub-title>Rosszkor rossz helyen S03 E03. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Rosszkor rossz helyen S03 E03. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260703044000 +0200" stop="20260703052500 +0200" channel="prima-cool-sk">
+    <title>Magnum III (4)</title>
+    <sub-title>Adok-kapok S03 E04. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Adok-kapok S03 E04. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</desc>
+    <rating system="AGE">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20260703052500 +0200" stop="20260703061000 +0200" channel="prima-cool-sk">
+    <title>Castle II (17)</title>
+    <sub-title>Golyóba zárt üzenet S02 E17. Sorozatgyilkos szedi áldozatait New York különböző pontjain, aki hátborzongató módon üzen a Castle által kitalált Nikki Heat nyomozónak: az áldozatokba lőtt golyókkal hagy jeleket.</sub-title>
+    <desc>Golyóba zárt üzenet S02 E17. Sorozatgyilkos szedi áldozatait New York különböző pontjain, aki hátborzongató módon üzen a Castle által kitalált Nikki Heat nyomozónak: az áldozatokba lőtt golyókkal hagy jeleket.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260703061000 +0200" stop="20260703070000 +0200" channel="prima-cool-sk">
+    <title>A nagy svindli II (13)</title>
+    <sub-title>Róka fogta csuka S02 E13. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</sub-title>
+    <desc>Róka fogta csuka S02 E13. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260703105500 +0200" stop="20260703120000 +0200" channel="prima-cool-sk">
+    <title>Knight Rider I (21)</title>
+    <sub-title>A Tolvaj S01 E21. Számítógépes szoftvereket lopnak el a Deltron Micronics cégtől. Michael gyanúja szerint a cég egyik alkalmazottja sáros az ügyben.</sub-title>
+    <desc>A Tolvaj S01 E21. Számítógépes szoftvereket lopnak el a Deltron Micronics cégtől. Michael gyanúja szerint a cég egyik alkalmazottja sáros az ügyben.</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260703120000 +0200" stop="20260703125500 +0200" channel="prima-cool-sk">
+    <title>Castle II (17)</title>
+    <sub-title>Golyóba zárt üzenet S02 E17. Sorozatgyilkos szedi áldozatait New York különböző pontjain, aki hátborzongató módon üzen a Castle által kitalált Nikki Heat nyomozónak: az áldozatokba lőtt golyókkal hagy jeleket.</sub-title>
+    <desc>Golyóba zárt üzenet S02 E17. Sorozatgyilkos szedi áldozatait New York különböző pontjain, aki hátborzongató módon üzen a Castle által kitalált Nikki Heat nyomozónak: az áldozatokba lőtt golyókkal hagy jeleket.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260703125500 +0200" stop="20260703135000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek V (2)</title>
+    <sub-title>Jó szomszédság S05 E02. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Jó szomszédság S05 E02. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260703135000 +0200" stop="20260703145000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek V (3)</title>
+    <sub-title>Zsarnokok S05 E03. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Zsarnokok S05 E03. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260703145000 +0200" stop="20260703155000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (3)</title>
+    <sub-title>Rosszkor rossz helyen S03 E03. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Rosszkor rossz helyen S03 E03. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260703155000 +0200" stop="20260703165000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (4)</title>
+    <sub-title>Adok-kapok S03 E04. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Adok-kapok S03 E04. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</desc>
+    <rating system="AGE">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20260703165000 +0200" stop="20260703175000 +0200" channel="prima-cool-sk">
+    <title>CSI: Miami helyszínelők IX (3)</title>
+    <sub-title>Ne lásd a gonoszt! S09 E03. Egy kislányt elrabolnak és a helyszínelők egyetlen szemtanúja egy vak férfi, aki hallotta a támadást, a szemtanú Horatiót egy régi ellenségéhez vezeti.</sub-title>
+    <desc>Ne lásd a gonoszt! S09 E03. Egy kislányt elrabolnak és a helyszínelők egyetlen szemtanúja egy vak férfi, aki hallotta a támadást, a szemtanú Horatiót egy régi ellenségéhez vezeti.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260703175000 +0200" stop="20260703185500 +0200" channel="prima-cool-sk">
+    <title>Magnum II (16)</title>
+    <sub-title>Olasz nyaklánc S02 E16. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Olasz nyaklánc S02 E16. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260703185500 +0200" stop="20260703200000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (17)</title>
+    <sub-title>Futball életre-halálra S02 E17. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Futball életre-halálra S02 E17. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260703200000 +0200" stop="20260703205500 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk III (3)</title>
+    <sub-title>A lőgyakorlat S03 E03. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>A lőgyakorlat S03 E03. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260703205500 +0200" stop="20260703220000 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk III (4)</title>
+    <sub-title>Bolondok napja S03 E04. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>Bolondok napja S03 E04. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260703220000 +0200" stop="20260703230000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (5)</title>
+    <sub-title>Viharos kaland S03 E05. Lecsap a szigetre a Jenna hurrikán. Magnum és barátai a La Marianában húzzák meg magukat, ám a vihar elől ugyanitt talál menedékre két fegyveres gyilkos.</sub-title>
+    <desc>Viharos kaland S03 E05. Lecsap a szigetre a Jenna hurrikán. Magnum és barátai a La Marianában húzzák meg magukat, ám a vihar elől ugyanitt talál menedékre két fegyveres gyilkos.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260703230000 +0200" stop="20260704000000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (6)</title>
+    <sub-title>Ne szólj szám! S03 E06. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Ne szólj szám! S03 E06. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260704000000 +0200" stop="20260704010000 +0200" channel="prima-cool-sk">
+    <title>Castle II (18)</title>
+    <sub-title>A nagy durranás S02 E18. Beckett csodával határos módon élve kerül ki a robbanásból, amely elpusztította a lakását.</sub-title>
+    <desc>A nagy durranás S02 E18. Beckett csodával határos módon élve kerül ki a robbanásból, amely elpusztította a lakását.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260704010000 +0200" stop="20260704015500 +0200" channel="prima-cool-sk">
+    <title>X-akták X (2)</title>
+    <sub-title>Mutáció S10 E02.</sub-title>
+    <desc>Mutáció S10 E02.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260704015500 +0200" stop="20260704025500 +0200" channel="prima-cool-sk">
+    <title>X-akták X (3)</title>
+    <sub-title>A gyíkember S10 E03.</sub-title>
+    <desc>A gyíkember S10 E03.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260704025500 +0200" stop="20260704035500 +0200" channel="prima-cool-sk">
+    <title>CSI: A helyszínelők XII (3)</title>
+    <sub-title>Keserédes S12 E03. Egy évekkel ezelőtt rács mögé juttatott perverz szadista szabadlábra kerül és úgy tűnik, ugyanott folytatja, ahol abbahagyta.</sub-title>
+    <desc>Keserédes S12 E03. Egy évekkel ezelőtt rács mögé juttatott perverz szadista szabadlábra kerül és úgy tűnik, ugyanott folytatja, ahol abbahagyta.</desc>
+    <rating system="AGE">
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20260704035500 +0200" stop="20260704044000 +0200" channel="prima-cool-sk">
+    <title>Magnum III (5)</title>
+    <sub-title>Viharos kaland S03 E05. Lecsap a szigetre a Jenna hurrikán. Magnum és barátai a La Marianában húzzák meg magukat, ám a vihar elől ugyanitt talál menedékre két fegyveres gyilkos.</sub-title>
+    <desc>Viharos kaland S03 E05. Lecsap a szigetre a Jenna hurrikán. Magnum és barátai a La Marianában húzzák meg magukat, ám a vihar elől ugyanitt talál menedékre két fegyveres gyilkos.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260704044000 +0200" stop="20260704052500 +0200" channel="prima-cool-sk">
+    <title>Magnum III (6)</title>
+    <sub-title>Ne szólj szám! S03 E06. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</sub-title>
+    <desc>Ne szólj szám! S03 E06. Thomas Magnum három jó barátjával együtt Afganisztánból tér vissza az Egyesült Államokba, de nem a korábbi lakhelyére, hanem Hawaiira.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260704052500 +0200" stop="20260704061000 +0200" channel="prima-cool-sk">
+    <title>Castle II (18)</title>
+    <sub-title>A nagy durranás S02 E18. Beckett csodával határos módon élve kerül ki a robbanásból, amely elpusztította a lakását.</sub-title>
+    <desc>A nagy durranás S02 E18. Beckett csodával határos módon élve kerül ki a robbanásból, amely elpusztította a lakását.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260704061000 +0200" stop="20260704070000 +0200" channel="prima-cool-sk">
+    <title>A nagy svindli II (14)</title>
+    <sub-title>Visszavágó S02 E14. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</sub-title>
+    <desc>Visszavágó S02 E14. Neal Caffrey, a szélhámos sikeresen meggyőzi nagy riválisát, Peter Burke FBI-ügynököt, hogy dolgozzanak össze. A bizalmatlanság ellenére párosuk meglepően eredményesnek bizonyul.</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260704104000 +0200" stop="20260704114000 +0200" channel="prima-cool-sk">
+    <title>Magnum II (14)</title>
+    <sub-title>Személyes ügy S02 E14. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Személyes ügy S02 E14. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260704114000 +0200" stop="20260704124500 +0200" channel="prima-cool-sk">
+    <title>Magnum II (15)</title>
+    <sub-title>Próbálj emlékezni S02 E15. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</sub-title>
+    <desc>Próbálj emlékezni S02 E15. Thomas Magnum magánnyomozóként dolgozik a napfényes Hawaii szigetén. Az ügyek megoldásában - sokszor akaratukon kívül - TC, Rick és Higgins segít neki.</desc>
+    <rating system="AGE">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20260704124500 +0200" stop="20260704134000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (10)</title>
+    <sub-title>Késő bánat! S04 E10. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Késő bánat! S04 E10. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260704134000 +0200" stop="20260704144000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (11)</title>
+    <sub-title>Az Úr napja S04 E11. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Az Úr napja S04 E11. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260704144000 +0200" stop="20260704154000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (12)</title>
+    <sub-title>A barátok szemében S04 E12. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>A barátok szemében S04 E12. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260704154000 +0200" stop="20260704164000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (13)</title>
+    <sub-title>Helló, kislány! S04 E13. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Helló, kislány! S04 E13. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260704164000 +0200" stop="20260704174000 +0200" channel="prima-cool-sk">
+    <title>Született feleségek IV (14)</title>
+    <sub-title>Nyíló ajtók S04 E14. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</sub-title>
+    <desc>Nyíló ajtók S04 E14. Mesés hangulatú külváros, gyönyörű házak, csodás kertek, kedves emberek.</desc>
+    <rating system="AGE">
+      <value>11</value>
+    </rating>
+  </programme>
+  <programme start="20260704174000 +0200" stop="20260704185000 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk II (8)</title>
+    <sub-title>Az esküvő S02 E08. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>Az esküvő S02 E08. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260704185000 +0200" stop="20260704200000 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk III (1)</title>
+    <sub-title>A titokra fény derül S03 E01. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>A titokra fény derül S03 E01. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260704200000 +0200" stop="20260704205500 +0200" channel="prima-cool-sk">
+    <title>A mi kis falunk III (2)</title>
+    <sub-title>A disznóvágás S03 E02. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</sub-title>
+    <desc>A disznóvágás S03 E02. A sorozat egy kis falu mulatságos hétköznapjait mutatja be olyan karakterek segítségével, akikkel csak és kizárólag itt találkozhatunk.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260704205500 +0200" stop="20260704225500 +0200" channel="prima-cool-sk">
+    <title>Szörnyek az űrlények ellen</title>
+    <sub-title>Susant váratlanul telibe kapja egy űrbéli trutyival teli meteorit az esküvője napján. A hadsereg foglyul ejti a rejtélyes módon 15 méteresre nőtt lányt, és egy titkos kormányzati létesítménybe viszi.</sub-title>
+    <desc>Susant váratlanul telibe kapja egy űrbéli trutyival teli meteorit az esküvője napján. A hadsereg foglyul ejti a rejtélyes módon 15 méteresre nőtt lányt, és egy titkos kormányzati létesítménybe viszi.</desc>
+    <rating system="AGE">
+      <value>7</value>
+    </rating>
+    <category lang="en">Children's / Youth programs : Cartoons / Puppets</category>
+  </programme>
+  <programme start="20260704225500 +0200" stop="20260705005000 +0200" channel="prima-cool-sk">
+    <title>Madagaszkár</title>
+    <sub-title>Alex, az oroszlán, Marty, a zebra, Melman, a zsiráf és Gloria, a víziló eddigi életüket a Central Park állatkertjében töltötték. Marty szökése azonban véget vet a fogságban töltött kellemes éveknek.</sub-title>
+    <desc>Alex, az oroszlán, Marty, a zebra, Melman, a zsiráf és Gloria, a víziló eddigi életüket a Central Park állatkertjében töltötték. Marty szökése azonban véget vet a fogságban töltött kellemes éveknek.</desc>
+    <rating system="AGE">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20260705005000 +0200" stop="20260705014000 +0200" channel="prima-cool-sk">
+    <title>Kegyetlen nyár II (2)</title>
+    <sub-title>Érted bármit S02 E02. Isabella egyre közelebb kerül Luke-hoz, miközben, minden igyekezete ellenére, Megannal szinte képtelen kapcsolatot teremteni.</sub-title>
+    <desc>Érted bármit S02 E02. Isabella egyre közelebb kerül Luke-hoz, miközben, minden igyekezete ellenére, Megannal szinte képtelen kapcsolatot teremteni.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260705014000 +0200" stop="20260705024500 +0200" channel="prima-cool-sk">
+    <title>Kegyetlen nyár II (3)</title>
+    <sub-title>Véres ököl S02 E03. A Csendes-óceán északnyugati részén, egy idilli kisvárosban három tinédzser barátsága veszélybe kerül.</sub-title>
+    <desc>Véres ököl S02 E03. A Csendes-óceán északnyugati részén, egy idilli kisvárosban három tinédzser barátsága veszélybe kerül.</desc>
+    <rating system="AGE">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20260705024500 +0200" stop="20260705034500 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (14)</title>
+    <sub-title>Félelmetes szörnyek S09 E14.</sub-title>
+    <desc>Félelmetes szörnyek S09 E14.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260705034500 +0200" stop="20260705043500 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (15)</title>
+    <sub-title>Cápaveszély S09 E15.</sub-title>
+    <desc>Cápaveszély S09 E15.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260705043500 +0200" stop="20260705052000 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (16)</title>
+    <sub-title>William S09 E16.</sub-title>
+    <desc>William S09 E16.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260705052000 +0200" stop="20260705061000 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (17)</title>
+    <sub-title>A búcsú S09 E17.</sub-title>
+    <desc>A búcsú S09 E17.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20260705061000 +0200" stop="20260705070000 +0200" channel="prima-cool-sk">
+    <title>X-akták IX (18)</title>
+    <sub-title>Boldog napok S09 E18.</sub-title>
+    <desc>Boldog napok S09 E18.</desc>
+    <rating system="AGE">
+      <value>12</value>
+    </rating>
   </programme>
   <programme start="20260628022500 +0200" stop="20260628043500 +0200" channel="33-joj">
     <title>Miluj suseda svojho</title>

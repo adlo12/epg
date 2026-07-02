@@ -1,7 +1,7 @@
-updated=2026-07-01 20:23:02 UTC
+updated=2026-07-02 07:11:06 UTC
 source=https://raw.githubusercontent.com/370network/skylink-xmltv/refs/heads/main/a3b_a1.xml
 time_shift_hours=2
-matched_channels=99
-programmes=18162
+matched_channels=100
+programmes=18326
 first_start=20260628000000 +0200
 last_stop=20260706110000 +0200
