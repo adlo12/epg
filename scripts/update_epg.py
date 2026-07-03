@@ -27,7 +27,7 @@ PUBLIC_EPG = PUBLIC / "epg.xml"
 MATCH_REPORT = PUBLIC / "skylink_epg_matches.csv"
 STATUS = PUBLIC / "status.txt"
 
-TIME_SHIFT_HOURS = 2
+TIME_SHIFT_HOURS = 0
 TVSMS_DAYS_BACK = 1
 TVSMS_DAYS_FORWARD = 5
 BRATISLAVA = ZoneInfo("Europe/Bratislava")
